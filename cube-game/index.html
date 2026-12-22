@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+<title>Мини-игра «До / После»: соберите HR-куб — MOLGA Consulting</title>
+<meta name="description" content="Мини-игра «До / После»: защёлкните пять граней-болей и соберите HR-куб вокруг ИИ-ядра. Результат можно открыть в Blueprint или унести в ИИ-куб.">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOLGA Consulting">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Мини-игра «До / После»: соберите HR-куб — MOLGA Consulting">
+<meta property="og:description" content="Мини-игра «До / После»: защёлкните пять граней-болей и соберите HR-куб вокруг ИИ-ядра. Результат можно открыть в Blueprint или унести в ИИ-куб.">
+
+<meta property="og:image" content="https://www.molga.ru/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MOLGA Consulting — HR-консалтинг и автоматизация HR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Мини-игра «До / После»: соберите HR-куб — MOLGA Consulting">
+<meta name="twitter:description" content="Мини-игра «До / После»: защёлкните пять граней-болей и соберите HR-куб вокруг ИИ-ядра. Результат можно открыть в Blueprint или унести в ИИ-куб.">
+<meta name="twitter:image" content="https://www.molga.ru/assets/og-image.jpg">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.molga.ru/#organization","name":"MOLGA Consulting","legalName":"ООО «МОЛГА Консалтинг»","url":"https://www.molga.ru/","logo":"https://www.molga.ru/assets/logo.png","email":"molga@molga.ru","telephone":"+7 495 926-98-07","foundingDate":"2006","address":{"@type":"PostalAddress","postalCode":"117105","addressLocality":"Москва","streetAddress":"Варшавское шоссе, д. 1, стр. 1–2, БЦ «W-Plaza»","addressCountry":"RU"},"sameAs":["https://vk.com/molga_consulting"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.molga.ru/#website","url":"https://www.molga.ru/","name":"MOLGA Consulting","inLanguage":"ru-RU","publisher":{"@id":"https://www.molga.ru/#organization"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://www.molga.ru/"},{"@type":"ListItem","position":2,"name":"До / После · мини-игра","item":"https://www.molga.ru/cube-game/"}]}</script>
+    <link rel="icon" type="image/svg+xml" href="/molga-site/assets/favicon.svg">
+    <link rel="preload" href="/molga-site/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/molga-site/fonts/golos-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/molga-site/fonts/golos-text.css">
+    <link rel="stylesheet" href="/molga-site/molga-extras.css?v=20261221b">
+    <link rel="stylesheet" href="/molga-site/assets/consent.css">
+    
+  <style>:root{--brand-navy: #00367b;--brand-red: #ed1b23;--brand-red-text: #c4161c;--brand-white: #ffffff;--brand-light-blue: #eaf1fb;--brand-light-grey: #f4f6f8;--brand-text: #1b2430;--brand-grey: #5b6472;--brand-lines: #dde3ea;--brand-accent-blue: #0070c0;--brand-dark-bg: #020b1e;--brand-dark-top: #0e2b44;--brand-font: "Golos Text", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;--brand-focus: 0 0 0 3px rgba(0, 112, 192, .55)}
+</style>
+<link rel="stylesheet" href="/molga-site/_astro/_slug_.CfARL82I.css"></head>
+  <body class="subpage game-page-wrap">
+    
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header class="site-header">
+  <a class="logo-chip" href="/molga-site/" aria-label="MOLGA Consulting — на главную"><img src="/molga-site/assets/logo.png" alt="MOLGA Consulting" width="1237" height="436"></a>
+  <nav class="nav" aria-label="Главное меню">
+    <div class="nav-item mega-wrap" id="megaWrap">
+      <button type="button" class="nav-link mega-btn" id="megaBtn" aria-expanded="false" aria-controls="megaMenu" aria-haspopup="true">Услуги <span class="mega-caret" aria-hidden="true">▾</span></button>
+      <div class="mega-menu" id="megaMenu" hidden>
+        <div class="mega-inner">
+          <p class="mega-kicker">6 направлений</p>
+          <div class="mega-grid">
+            <a class="mega-item" href="/molga-site/services/avtomatizatsiya-hr-protsessov/"><span class="mega-num">01</span><span class="mega-name">Автоматизация HR-процессов</span><span class="mega-desc">Нанять, КЭДО, расчёты, таланты, сервисы — 5 процессов</span></a>
+            <a class="mega-item" href="/molga-site/services/importozameshchenie/"><span class="mega-num">02</span><span class="mega-name">Российские решения и импортозамещение</span><span class="mega-desc">Поэтапный переход без остановки контура</span></a>
+            <a class="mega-item" href="/molga-site/solutions/sap-hcm/"><span class="mega-num">03</span><span class="mega-name">Поддержка и локализация SAP HCM</span><span class="mega-desc">Ноты под законы РФ, SLA, развитие</span></a>
+            <a class="mega-item" href="/molga-site/services/consulting-transformation/"><span class="mega-num">04</span><span class="mega-name">Бизнес-консалтинг и HR-трансформация</span><span class="mega-desc">Зрелость, процессы, ОЦО, оргдизайн, DEX</span></a>
+            <a class="mega-item" href="/molga-site/solutions/products/"><span class="mega-num">05</span><span class="mega-name">Продукты MOLGA — HR Room</span><span class="mega-desc">Готовые модули и линейка HRroom</span></a>
+            <a class="mega-item" href="/molga-site/services/ai-in-hr/"><span class="mega-num">06</span><span class="mega-name">ИИ в HR-процессах</span><span class="mega-desc">Прикладной ИИ и контроль человека</span></a>
+          </div>
+          <a class="mega-all" href="/molga-site/#services">Все услуги →</a>
+        </div>
+      </div>
+    </div>
+    <a href="/molga-site/#solutions">Решения</a>
+    <a href="/molga-site/#clients">Клиенты</a>
+    <a href="/molga-site/#partners">Партнёры</a>
+    <div class="nav-item about-wrap" id="aboutWrap">
+      <button type="button" class="nav-link about-btn" id="aboutBtn" aria-expanded="false" aria-controls="aboutMenu" aria-haspopup="true">О компании <span class="mega-caret" aria-hidden="true">▾</span></button>
+      <div class="about-menu" id="aboutMenu" hidden>
+        <a href="/molga-site/about/">О компании</a>
+        <a href="/molga-site/about/values/">Ценности компании</a>
+        <a href="/molga-site/about/leadership/">Руководство</a>
+        <a href="/molga-site/about/careers/">Карьера</a>
+      </div>
+    </div>
+    <a href="/molga-site/news/">Новости</a>
+    <a href="/molga-site/#contacts">Контакты</a>
+  </nav>
+  <div class="header-right">
+    <div class="site-search" id="siteSearch">
+      <button type="button" class="search-btn" id="searchBtn" aria-label="Поиск по сайту" aria-expanded="false" aria-controls="searchForm">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <form class="search-form" id="searchForm" role="search" action="#search" novalidate>
+        <input type="text" id="searchInput" name="q" placeholder="Поиск по сайту" aria-label="Поиск по сайту" autocomplete="off">
+        <button type="submit" class="search-submit">Найти</button>
+      </form>
+      <p class="search-pop" id="searchPop" role="status" hidden></p>
+    </div>
+    <a class="phone" href="tel:+74959269807">+7 (495) 926-98-07</a>
+    <a class="btn btn-primary btn-sm" href="/molga-site/?topic=%D0%9E%D1%82%20%D1%80%D0%B0%D0%B7%D1%80%D0%BE%D0%B7%D0%BD%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%B1%D0%BE%D0%BB%D0%B5%D0%B9%20%E2%80%94%20%D0%BA%20%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%BC%D1%83%20%D0%BA%D0%BE%D0%BD%D1%82%D1%83%D1%80%D1%83#form">Получить консультацию</a>
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu" type="button">☰</button>
+  </div>
+</header>
+
+<main id="main" class="page-main">
+  <section class="game-page">
+    <div class="page-inner game-head">
+      <a class="game-back" href="/molga-site/">← На главную</a>
+      <nav class="crumbs" aria-label="Хлебные крошки"><a href="/molga-site/">Главная</a><span aria-hidden="true">/</span><span aria-current="page">До / После · мини-игра</span></nav>
+      <p class="page-kicker">До / После · мини-игра</p>
+      <h1>От разрозненных болей — к собранному контуру</h1>
+      <p class="page-lead">Нажмите на красную грань, чтобы защёлкнуть её в собранный процесс. Пять граней — и HR-куб собран вокруг ИИ-ядра: результат можно открыть в Blueprint или унести в ИИ-куб.</p>
+    </div>
+    <div class="page-inner game-stage" id="do-posle" data-phase="disassembled_pain">
+      <div class="bs-scene" id="bsScene" aria-label="HR-куб: 27 модулей, 5 граней болей">
+        <div class="bs-cube" id="bsCube"><!-- 27 кубиков строит скрипт --></div>
+      </div>
+      <div class="bs-ctl">
+        <div class="bs-status"><span class="bs-count" id="baCount">Собрано: 0 / 5</span><span class="bs-bar" aria-hidden="true"><i id="baBar"></i></span></div>
+        <div class="bs-btns">
+          <button type="button" class="bs-btn bs-btn-primary" id="baSnapAll">Собрать всё</button>
+          <button type="button" class="bs-btn" id="baDisassemble" aria-pressed="false" disabled>Разобрать куб</button>
+          <button type="button" class="bs-btn bs-toggle" id="baAuto" aria-pressed="false">Авто-демо</button>
+          <button type="button" class="bp-open-btn js-bp-open">Blueprint: 5 процессов →</button>
+          <a class="bs-btn" id="baDiscuss" href="/molga-site/#form">Обсудить такой переход</a>
+        </div>
+        <p class="bs-diag" id="baDiag" role="status" aria-live="polite">Диагноз: 5 процессов живут в разрозненных системах и ручных сверках. Нажмите на грань, чтобы защёлкнуть её.</p>
+        <p class="bs-link" id="baLink" hidden></p>
+        <div class="bs-cta" id="baSimCtaWrap" hidden><button type="button" class="btn btn-primary" id="baSimCta"></button></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer footer-v9 footer-v12" id="contacts">
+  <div class="footer-inner fv9-inner">
+    <div class="fv9-top">
+      <div class="logo-chip small"><img src="/molga-site/assets/logo.png" alt="MOLGA Consulting" width="1237" height="436" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="fv12-cols">
+      <div class="fv12-col">
+        <h4>Решения по управлению персоналом</h4>
+        <p class="fv12-phone"><span class="fv12-cap">Консультация</span><br><a href="tel:+74959269807">8 (495) 926 98 07</a></p>
+        <p class="fv12-mail"><span class="fv12-cap">По вопросам сотрудничества</span><br><a href="mailto:pr@molga.ru">pr@molga.ru</a></p>
+        <p class="fv12-addr">117105, Москва, Варшавское шоссе, д. 1, стр. 1–2, БЦ «W-Plaza»</p>
+      </div>
+      <div class="fv12-col">
+        <h4>Направления</h4>
+        <div class="fv12-directions">
+          <span>Автоматизация HR</span>
+          <span>HR бизнес-консалтинг</span>
+          <span>Управленческий консалтинг</span>
+          <span>Бизнес-аналитика</span>
+          <span>Мобильные решения</span>
+          <span>Управление безопасностью труда и охраной здоровья</span>
+          <span>Сопровождение и поддержка</span>
+          <a href="/molga-site/privacy/" target="_blank" rel="noopener">Конфиденциальность</a>
+          <span>Охрана труда</span>
+        </div>
+      </div>
+      <div class="fv12-col">
+        <h4>Компания</h4>
+        <a href="/molga-site/about/">О компании</a>
+        <a href="/molga-site/about/values/">Ценности компании</a>
+        <a href="/molga-site/about/leadership/">Руководство</a>
+        <a href="/molga-site/about/careers/">Карьера</a>
+        <a href="/molga-site/news/">Новости</a>
+        <a href="/molga-site/#cases">Кейсы</a>
+        <a href="/molga-site/#contacts">Контакты</a>
+      </div>
+    </div>
+    <p class="fv12-legal">«MOLGA» — зарегистрированный товарный знак. Наименования «MOLGA» и «MOLGA Consulting» в зависимости от контекста могут относиться к ООО «МОЛГА», ООО «МОЛГА Консалтинг» и другим компаниям, работающим под брендом.</p>
+    <p class="fv9-bottom">© 2006–2026. ООО «МОЛГА Консалтинг» — HR-консалтинг, автоматизация процессов и прикладной ИИ. · <a href="/molga-site/privacy/" target="_blank" rel="noopener">Политика обработки персональных данных</a></p>
+  </div>
+</footer>
+
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <button type="button" class="mm-close" id="mmClose" aria-label="Закрыть меню">×</button>
+  <a href="/molga-site/">Главная</a>
+  <a href="/molga-site/#services">Услуги</a>
+  <a href="/molga-site/#solutions">Решения</a>
+  <a href="/molga-site/#clients">Клиенты</a>
+  <a href="/molga-site/#partners">Партнёры</a>
+  <a href="/molga-site/about/">О компании</a>
+  <a href="/molga-site/news/">Новости</a>
+  <a href="/molga-site/#cases">Кейсы</a>
+  <a href="/molga-site/services/avtomatizatsiya-hr-protsessov/">Автоматизация HR-процессов</a>
+  <a href="/molga-site/cube-game/">До / После: собери HR-куб</a>
+  <a href="/molga-site/ai-cube/">ИИ-куб: симулятор</a>
+  <a href="/molga-site/about/values/">Ценности компании</a>
+  <a href="/molga-site/about/leadership/">Руководство</a>
+  <a href="/molga-site/about/careers/">Карьера</a>
+  <a href="/molga-site/#contacts">Контакты</a>
+</div>
+<div class="blueprint" id="blueprint" role="dialog" aria-modal="true" aria-labelledby="bpTitle" hidden>
+  <div class="bp-top">
+    <div class="bp-brand">
+      <span class="logo-chip small"><img src="/molga-site/assets/logo.png" alt="MOLGA Consulting" width="1237" height="436" loading="lazy" decoding="async"></span>
+      <span class="bp-brand-name">Blueprint · HR-процессы</span>
+    </div>
+    <nav class="bp-index" id="bpIndex" aria-label="Индекс процессов"></nav>
+    <button type="button" class="bp-close" id="bpClose" aria-label="Закрыть Blueprint"><span class="bp-close-word">Закрыть</span><span aria-hidden="true">×</span></button>
+  </div>
+  <div class="bp-body">
+    <nav class="bp-rail" id="bpRail" aria-label="5 процессов Blueprint"></nav>
+    <div class="bp-main" id="bpMain" tabindex="-1">
+      <p class="bp-crumbs" id="bpCrumbs"></p>
+      <h2 class="bp-title" id="bpTitle"></h2>
+      <p class="bp-sub" id="bpSub"></p>
+      <div class="bp-state" aria-label="Состояние процесса">
+        <div class="bp-state-switch" role="group" aria-label="Переключатель До / После">
+          <button type="button" class="bp-state-btn" data-bp-state="before" aria-pressed="false">До</button>
+          <button type="button" class="bp-state-btn is-on" data-bp-state="after" aria-pressed="true">После</button>
+        </div>
+        <p class="bp-state-line" id="bpStateLine"></p>
+      </div>
+      <section class="bp-block" aria-label="Что вы получаете в управлении">
+        <p class="bp-kicker">Что вы получаете в управлении</p>
+        <p class="bp-effect" id="bpEffect"></p>
+      </section>
+      <section class="bp-block" aria-label="Честная рамка: ИИ и человек">
+        <p class="bp-kicker">Честная рамка: ИИ и человек</p>
+        <div class="bp-ai" id="bpAi"></div>
+      </section>
+      <p class="bp-foot-note">Ориентиры и метрики уточняются на диагностике под ваш контур.</p>
+    </div>
+    <aside class="bp-side" aria-label="На чём собираем и действия">
+      <div class="bp-side-card glass">
+        <p class="bp-side-kicker">На чём собираем</p>
+        <div class="bp-chips" id="bpChips"></div>
+        <p class="bp-side-note">Платформы ведут на страницы раздела «Решения», продукты HRroom — на сайт hr-room.ru.</p>
+      </div>
+      <div class="bp-side-card bp-cta-card glass">
+        <p class="bp-side-kicker">Следующий шаг</p>
+        <button type="button" class="btn btn-primary btn-block bp-cta" id="bpCtaSim"></button>
+        <button type="button" class="btn btn-ghost btn-block bp-cta2" id="bpCtaBudget" hidden></button>
+        <button type="button" class="btn btn-ghost btn-block bp-cta2" id="bpCtaForm"></button>
+        <p class="bp-meta" id="bpMeta"></p>
+      </div>
+    </aside>
+  </div>
+</div>
+    
+    
+    <script>window.__MOLGA_BASE__ = "/molga-site/";</script>
+    <script src="/molga-site/assets/inquiry-context.js"></script>
+    <script>(function(){
+  'use strict';
+  /* ================= Утилиты ================= */
+  var $ = function(s, r){ return (r || document).querySelector(s); };
+  var $$ = function(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  function escapeHtml(s){ return String(s).replace(/[&<>"']/g, function(ch){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[ch]; }); }
+  function clamp(v, a, b){ return Math.max(a, Math.min(b, v)); }
+  function lerp(a, b, t){ return a + (b - a) * t; }
+  function easeOutCubic(t){ return 1 - Math.pow(1 - t, 3); }
+  function mulberry32(a){ return function(){ a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function joinLabels(labels){ if (!labels.length) return ''; if (labels.length === 1) return labels[0]; return labels.slice(0, -1).join(', ') + ' и ' + labels[labels.length - 1]; }
+  var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function isMobile(){ return !!(window.matchMedia && window.matchMedia('(max-width: 1020px)').matches); }
+
+  /* ================= Конфиг граней «До / После» и Blueprint (единый) ================= */
+  /* Единый конфиг 5 игровых граней (мини-игра «До / После» + Blueprint): id, beforeLabel, afterLabel, processId, roleId, hrroomUrl, product */
+  var BP_FACES = [
+    { id: 'f-recruit', num: '01', processId: 'recruit', beforeLabel: 'разрозненные заявки', afterLabel: 'единый маршрут и онбординг', roleId: 'ta', hrroomUrl: 'https://hr-room.ru/', product: 'HRroom · SAP SuccessFactors' },
+    { id: 'f-kdp', num: '02', processId: 'kdp', beforeLabel: 'ручные приказы и правки оргструктуры', afterLabel: 'КЭДО HRroom и оргпланер', roleId: 'kdp', hrroomUrl: 'https://hr-room.ru/kedo', product: 'HRroom КЭДО · SAP HCM' },
+    { id: 'f-payroll', num: '03', processId: 'payroll', beforeLabel: 'правки в Excel перед закрытием', afterLabel: 'единый расчёт и проводки', roleId: 'kdp', hrroomUrl: 'https://hr-room.ru/', product: 'SAP HCM · Проактивные выплаты' },
+    { id: 'f-talent', num: '04', processId: 'talent', beforeLabel: 'пустые матрицы и отток', afterLabel: 'профили, ИИ-сборка и HRroom', roleId: 'ld', hrroomUrl: 'https://hr-room.ru/profile', product: 'HRroom · VK People Hub Talent' },
+    { id: 'f-selfservice', num: '05', processId: 'selfservice', beforeLabel: 'зоопарк порталов', afterLabel: 'мобильный DEX и боты', roleId: null, hrroomUrl: 'https://hr-room.ru/profile', product: 'HRroom · HR-боты MOLGA' }
+  ];
+  function bpFaceByProcess(pid){ for (var i = 0; i < BP_FACES.length; i++) if (BP_FACES[i].processId === pid) return BP_FACES[i]; return null; }
+
+  var BP_SOL = {
+    'sap-hcm': { label: 'SAP HCM', type: 'page', href: '/molga-site/solutions/sap-hcm/' },
+    'sap-sf': { label: 'SAP SuccessFactors', type: 'page', href: '/molga-site/solutions/successfactors/' },
+    '1c': { label: '1С:ЗУП / HR', type: 'page', href: '/molga-site/solutions/1c-zup/' },
+    'vk': { label: 'VK People Hub Talent', type: 'page', href: '/molga-site/solutions/vk-people-hub-talent/' },
+    'websoft': { label: 'Websoft HCM', type: 'page', href: '/molga-site/solutions/websoft/' },
+    'mirapolis': { label: 'Mirapolis', type: 'page', href: '/molga-site/solutions/mirapolis/' },
+    'boss': { label: 'БОСС', type: 'page', href: '/molga-site/solutions/boss/' },
+    'galaktika': { label: 'Галактика ERP HR', type: 'page', href: '/molga-site/solutions/galaktika/' },
+    'wfm': { label: 'Workforce management', type: 'page', href: '/molga-site/solutions/workforce-management/' },
+    'hrroom': { label: 'HRroom', type: 'url', href: 'https://hr-room.ru/' },
+    'hrroom-kedo': { label: 'HRroom КЭДО', type: 'url', href: 'https://hr-room.ru/kedo' },
+    'hrroom-profile': { label: 'HRroom — портал сотрудника', type: 'url', href: 'https://hr-room.ru/profile' },
+    'kedo-molga': { label: 'КЭДО на molga.ru', type: 'url', href: 'https://www.molga.ru/services/avtomatizatsiya-kadrovogo-elektronnogo-dokumentooborota/' },
+    'proactive': { label: 'Проактивные выплаты', type: 'todo' },
+    'hr-bots': { label: 'HR-боты', type: 'todo' },
+    'voen': { label: 'Воинский учёт сотрудников', type: 'todo' },
+    'bitrix24': { label: 'Битрикс24', type: 'page', href: '/molga-site/solutions/1s-bitriks/' }
+  };
+
+  /* Маршрутизация: processId → roleId (симулятор) → solutions[] (раздел «Решения» / HRroom) */
+  var BP_ROUTES = {
+    recruit: { roleId: 'ta', extraRoles: [], solutions: ['sap-sf', '1c', 'vk', 'websoft', 'mirapolis', 'hrroom'] },
+    kdp: { roleId: 'kdp', extraRoles: [], solutions: ['hrroom-kedo', 'kedo-molga', 'voen', 'sap-hcm', 'galaktika', 'boss', 'wfm'] },
+    payroll: { roleId: 'kdp', extraRoles: ['budget'], solutions: ['proactive', 'hr-bots', 'sap-hcm', 'galaktika', 'boss', 'wfm'] },
+    talent: { roleId: 'ld', extraRoles: [], solutions: ['hrroom-profile', 'vk', 'mirapolis', 'websoft', 'sap-sf', 'hr-bots'] },
+    selfservice: { roleId: null, roleNote: 'выберите в симуляторе', extraRoles: [],
+      solutions: ['hrroom-profile', 'hrroom-kedo', { k: 'hr-bots', label: 'HR-боты MOLGA' }, 'bitrix24', { k: 'websoft', label: 'Websoft' }, 'mirapolis', 'vk'] }
+  };
+
+  /* Обратный маппинг для зеркальной перелинковки из «Решений» → Blueprint */
+  var BP_SOL_PROCESSES = {
+    'sap-sf': ['recruit', 'talent'],
+    '1c': ['recruit'],
+    'vk': ['recruit', 'talent', 'selfservice'],
+    'websoft': ['recruit', 'talent', 'selfservice'],
+    'mirapolis': ['recruit', 'talent', 'selfservice'],
+    'sap-hcm': ['kdp', 'payroll'],
+    'galaktika': ['kdp', 'payroll'],
+    'boss': ['kdp', 'payroll']
+  };
+  var SOL_BP = { 0: 'sap-hcm', 1: 'sap-sf', 2: '1c', 3: 'vk', 4: 'websoft', 5: 'mirapolis', 6: 'boss', 7: 'galaktika' };
+
+  var BP = [
+    { id: 'recruit', num: '01', title: 'Подбор и адаптация',
+      h: 'Подбор и адаптация: чтобы новичок не терялся между заявкой, hh.ru и первым приказом',
+      sub: 'Собираем найм и онбординг в один управляемый маршрут — от потребности в человеке до первых результатов на рабочем месте. Без писем «а ему уже выдали ноутбук?» и таблиц с разными версиями воронки.',
+      effect: 'ускорение работы с новичком, прозрачная воронка найма, единый опыт кандидата и сотрудника. Ориентиры и метрики уточняются на диагностике.',
+      ai: { green: 'структуризация резюме, слоты интервью, FAQ новичка', yellow: 'саммари и вопросы под роль', red: 'автоотсев без просмотра, финальный оффер, культура' },
+      cta: 'Собрать ИИ-куб для роли «Руководитель по подбору»', cta2: 'Обсудить ваш процесс подбора' },
+    { id: 'kdp', num: '02', title: 'Кадры и учёт рабочего времени',
+      h: 'Кадры и учёт времени: чтобы приказы, табели и отпуска сходились до закрытия расчёта',
+      sub: 'Выстраиваем базовый контур кадрового администрирования и учёта времени — от оргструктуры и штатного расписания до КЭДО, оргпланера, воинского учёта и передачи операций в ОЦО.',
+      effect: 'единый источник правды по людям и структуре, меньше ошибок на входе, масштабируемость под ОЦО.',
+      ai: { green: 'черновики справок, проверка комплектности, маршрутизация обращений', yellow: 'подсветка расхождений в графиках и регламентах', red: 'юридически значимые акты, воинский учёт, ЭП, расчёт выплат' },
+      cta: 'Собрать ИИ-куб для роли «Руководитель КДП»', cta2: 'Обсудить ваш контур КДП' },
+    { id: 'payroll', num: '03', title: 'Расчёт заработной платы',
+      h: 'Расчёт зарплаты: чтобы закрытие месяца не превращалось в марафон ручных корректировок',
+      sub: 'Выстраиваем сквозной расчётный контур — от сбора данных, межрасчётных выплат и премий до проводок в бухгалтерию, резервов отпусков и сдачи отчётности прямо из системы.',
+      effect: 'меньше ручных корректировок, прозрачные затраты на персонал, поддержка законодательства. Ориентиры — на диагностике под ваш контур.',
+      ai: { green: 'сводки отклонений, аномалии по правилам, ответы HR-ботов по расчётным листкам', yellow: 'пояснения к план-факту ФОТ', red: 'сам расчёт выплат, налогов, резервов и отчётности' },
+      cta: 'Собрать ИИ-куб для роли «Руководитель КДП»', cta2: 'Обсудить ваш расчётный контур' },
+    { id: 'talent', num: '04', title: 'Управление талантами',
+      h: 'Управление талантами: чтобы сильные люди росли внутри, а не уходили к конкурентам',
+      sub: 'Кадры решают всё. Помогаем выстроить систему, в которой талантливые сотрудники видят горизонт роста, получают поддержку вовремя и остаются с вами, а кадровый резерв работает на реальную преемственность.',
+      effect: 'удержание ценных кадров, закрытие ключевых ролей изнутри, осмысленные бюджеты на развитие.',
+      ai: { green: 'ИИ-профилирование (черновик), рекомендательная система HRroom, сводки 360°', yellow: 'валидация профиля с руководителем, вопросы для оценки, черновики ИПР', red: 'утверждение должности/грейда, комитеты, повышения, живые 1-on-1' },
+      cta: 'Собрать ИИ-куб для роли «Обучение и развитие»', cta2: 'Обсудить контур талантов' },
+    { id: 'selfservice', num: '05', title: 'Сервисы самообслуживания',
+      h: 'Сервисы самообслуживания: единый цифровой опыт сотрудника и руководителя — прямо в мобильном',
+      sub: 'Убираем разрозненные порталы, сложные формы и походы в кадры за каждой справкой. Выстраиваем логичный и бесшовный DEX, который усиливает людей, а не добавляет бюрократической нагрузки.',
+      effect: 'расчётные листки, отпуска и согласования под рукой, меньше однотипных обращений в HR.',
+      ai: { green: 'HR-боты по базе знаний, навигация, типовые заявки и справки', yellow: 'маршрутизация сложных обращений с контекстом', red: 'нестандартные споры и конфликтные кейсы' },
+      cta: 'Собрать ИИ-куб для сервисов самообслуживания', cta2: 'Обсудить ваш портал и DEX' }
+  ];
+  function bpById(id){ for (var i = 0; i < BP.length; i++) if (BP[i].id === id) return BP[i]; return null; }
+
+  /* ---------- Blueprint-оверлей: DOM и логика ---------- */
+  var bpEl = $('#blueprint'), bpRail = $('#bpRail'), bpIndex = $('#bpIndex'), bpMain = $('#bpMain');
+  var bpCrumbs = $('#bpCrumbs'), bpTitle = $('#bpTitle'), bpSub = $('#bpSub'), bpEffect = $('#bpEffect'), bpAi = $('#bpAi');
+  var bpChips = $('#bpChips'), bpCtaSim = $('#bpCtaSim'), bpCtaBudget = $('#bpCtaBudget'), bpCtaForm = $('#bpCtaForm'), bpMeta = $('#bpMeta'), bpClose = $('#bpClose'), bpStateLine = $('#bpStateLine');
+  var bpActive = 'recruit', bpState = 'after', bpLastFocus = null;
+
+
+  function bpStateSync(){
+    var f = bpFaceByProcess(bpActive);
+    $$('.bp-state-btn').forEach(function(b){
+      var on = b.getAttribute('data-bp-state') === bpState;
+      b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (bpStateLine && f){
+      bpStateLine.innerHTML = bpState === 'before'
+        ? '<span class="bp-st-tag bp-st-b">До</span>' + escapeHtml(f.beforeLabel)
+        : '<span class="bp-st-tag bp-st-a">После</span>' + escapeHtml(f.afterLabel);
+    }
+  }
+  function renderBlueprint(id){
+    var p = bpById(id) || BP[0];
+    bpActive = p.id;
+    var rt = BP_ROUTES[p.id] || { solutions: [] };
+    if (bpRail) bpRail.innerHTML = BP.map(function(x){
+      return '<button type="button" class="bp-proc' + (x.id === p.id ? ' is-on' : '') + '" data-bp="' + x.id + '" aria-pressed="' + (x.id === p.id ? 'true' : 'false') + '"><span class="bp-proc-num">' + x.num + '</span><span class="bp-proc-name">' + escapeHtml(x.title) + '</span><span class="bp-proc-tag">' + x.id + '</span></button>';
+    }).join('');
+    if (bpIndex) bpIndex.innerHTML = BP.map(function(x){
+      return '<button type="button" class="' + (x.id === p.id ? 'is-on' : '') + '" data-bp="' + x.id + '" aria-label="Процесс ' + x.num + ': ' + escapeHtml(x.title) + '" aria-pressed="' + (x.id === p.id ? 'true' : 'false') + '">' + x.num + '</button>';
+    }).join('');
+    if (bpCrumbs) bpCrumbs.innerHTML = 'MOLGA Consulting / Blueprint / <b>' + p.num + ' · ' + escapeHtml(p.title) + '</b> · ' + p.num + ' из 05';
+    if (bpTitle) bpTitle.textContent = p.h;
+    if (bpSub) bpSub.textContent = p.sub;
+    if (bpEffect) bpEffect.textContent = p.effect;
+    if (bpAi) bpAi.innerHTML =
+      '<div class="bp-ai-row bp-ai-g"><span class="bp-ai-emoji" aria-hidden="true">🟢</span><div><p class="bp-ai-label">Встраиваем в контур</p><p class="bp-ai-text">' + escapeHtml(p.ai.green) + '</p></div></div>' +
+      '<div class="bp-ai-row bp-ai-y"><span class="bp-ai-emoji" aria-hidden="true">🟡</span><div><p class="bp-ai-label">Ассистирование + человек</p><p class="bp-ai-text">' + escapeHtml(p.ai.yellow) + '</p></div></div>' +
+      '<div class="bp-ai-row bp-ai-r"><span class="bp-ai-emoji" aria-hidden="true">🔴</span><div><p class="bp-ai-label">Не трогаем ИИ</p><p class="bp-ai-text">' + escapeHtml(p.ai.red) + '</p></div></div>';
+    if (bpChips) bpChips.innerHTML = (rt.solutions || []).map(function(it){
+      var key = typeof it === 'string' ? it : it.k;
+      var m = BP_SOL[key]; if (!m) return '';
+      var label = (typeof it === 'object' && it.label) ? it.label : m.label;
+      if (m.type === 'page') return '<a class="bp-chip" href="' + m.href + '">' + escapeHtml(label) + '<em>→</em></a>';
+      if (m.type === 'url') return '<a class="bp-chip" href="' + m.href + '" target="_blank" rel="noopener">' + escapeHtml(label) + '<em>↗</em></a>';
+      return '<span class="bp-chip bp-chip-todo">' + escapeHtml(label) + '</span>';
+    }).join('');
+    if (bpCtaSim) bpCtaSim.textContent = p.cta + ' →';
+    if (bpCtaBudget){
+      var ex = (rt.extraRoles && rt.extraRoles.length) ? rt.extraRoles[0] : null;
+      if (ex){ bpCtaBudget.hidden = false; bpCtaBudget.textContent = 'Ещё роль: Руководитель по бюджетированию и планированию затрат (' + ex + ') →'; bpCtaBudget.dataset.role = ex; }
+      else bpCtaBudget.hidden = true;
+    }
+    if (bpCtaForm) bpCtaForm.textContent = p.cta2 + ' →';
+    if (bpMeta){
+      var rid = rt.roleId || null;
+      var extra = (rt.extraRoles && rt.extraRoles.length) ? ' (+ ' + rt.extraRoles[0] + ')' : '';
+      bpMeta.textContent = 'processId: ' + p.id + ' · роль: ' + (rid ? rid + extra : 'выберите в симуляторе');
+    }
+    bpStateSync();
+    if (bpMain) bpMain.scrollTop = 0;
+  }
+  function openBlueprint(id, state){
+    if (!bpEl) return;
+    if (bpEl.hidden) bpLastFocus = document.activeElement;
+    bpState = (state === 'before' || state === 'after') ? state : 'after';
+    bpEl.hidden = false;
+    document.body.style.overflow = 'hidden';
+    renderBlueprint(id || bpActive);
+    setTimeout(function(){ var cur = bpEl.querySelector('.bp-proc.is-on') || bpClose; if (cur) try { cur.focus({ preventScroll: true }); } catch (err) {} }, 60);
+  }
+  function closeBlueprint(){
+    if (!bpEl || bpEl.hidden) return;
+    bpEl.hidden = true;
+    document.body.style.overflow = '';
+    if (bpLastFocus && bpLastFocus.focus){ try { bpLastFocus.focus({ preventScroll: true }); } catch (err) {} }
+    bpLastFocus = null;
+  }
+  function bpGoSim(roleId){
+    var qs = '?processId=' + encodeURIComponent(bpActive) + (roleId ? '&roleId=' + encodeURIComponent(roleId) : '');
+    try { window.MOLGA_STATE = window.MOLGA_STATE || {}; window.MOLGA_STATE.blueprint = { processId: bpActive, roleId: roleId || null }; } catch (err) {}
+    closeBlueprint();
+    window.location.href = '/molga-site/ai-cube/' + qs;
+  }
+  function bpGoForm(){
+    var proc = bpById(bpActive); if (!proc) return;
+    var rt = BP_ROUTES[proc.id] || {};
+    var text = 'Blueprint · процесс ' + proc.num + ' («' + proc.title + '», processId: ' + proc.id + (rt.roleId ? ', roleId: ' + rt.roleId : '') + '). ' + proc.cta2 + '.';
+    var data = { text: text, note: 'Из Blueprint прикреплён процесс ' + proc.num + ' «' + proc.title + '».' };
+    closeBlueprint();
+    window.location.href = '/molga-site/?sim=' + encodeURIComponent(JSON.stringify(data)) + '#form';
+  }
+  if (bpEl){
+    bpEl.addEventListener('click', function(e){
+      var t = e.target;
+      var navBtn = t.closest ? t.closest('.bp-proc, #bpIndex button') : null;
+      if (navBtn){ renderBlueprint(navBtn.getAttribute('data-bp')); return; }
+      var stBtn = t.closest ? t.closest('[data-bp-state]') : null;
+      if (stBtn){ bpState = stBtn.getAttribute('data-bp-state') === 'before' ? 'before' : 'after'; bpStateSync(); return; }
+    });
+  }
+  if (bpClose) bpClose.addEventListener('click', closeBlueprint);
+  if (bpCtaSim) bpCtaSim.addEventListener('click', function(){ var rt = BP_ROUTES[bpActive] || {}; bpGoSim(rt.roleId || null); });
+  if (bpCtaBudget) bpCtaBudget.addEventListener('click', function(){ bpGoSim(bpCtaBudget.dataset.role || null); });
+  if (bpCtaForm) bpCtaForm.addEventListener('click', bpGoForm);
+  $$('.js-bp-open').forEach(function(b){
+    b.addEventListener('click', function(e){ e.preventDefault(); openBlueprint(null, 'after'); });
+  });
+
+  /* ---------- Мини-игра №2 «Найди свою боль → Защёлкни грань» ---------- */
+  /* Шина событий: pain_snapped, cube_disassembled, overlay_opened_from_game, simulator_handoff */
+  var CubeEvents = (function(){
+    var listeners = {};
+    function on(name, fn){ (listeners[name] = listeners[name] || []).push(fn); }
+    function emit(name, detail){
+      var ev = { name: name, detail: detail || {}, time: Date.now() };
+      window.__molgaEvents = window.__molgaEvents || [];
+      window.__molgaEvents.push(ev);
+      try { window.dispatchEvent(new CustomEvent('molga:' + name, { detail: ev.detail })); } catch (err) {}
+      (listeners[name] || []).forEach(function(fn){ try { fn(ev.detail); } catch (err) {} });
+    }
+    return { on: on, emit: emit };
+  })();
+
+  /* Стор состояния игры (аналог хука useCubePainGame): фазы, счётчик, история, handoff */
+  function useCubePainGame(){
+    var TARGETS = BP_FACES.map(function(f){ return f.processId; });
+    var state = {
+      phase: 'disassembled_pain',  /* disassembled_pain → snapping_tile → partial_ready → assembled_complete */
+      snapped: {},                 /* processId → true */
+      order: [],                   /* порядок защёлкивания */
+      selectedPains: [],           /* метки боли защёлкнутых граней */
+      history: null,               /* прошлый собранный набор — для сравнения после «Разобрать куб» */
+      completedCount: 0,
+      lastProcessId: null,
+      roleId: null,
+      auto: false                  /* «Авто-демо»: по умолчанию выключено */
+    };
+    var subs = [];
+    function notify(){ subs.forEach(function(fn){ fn(state); }); }
+    function face(pid){ return bpFaceByProcess(pid); }
+    function setPhase(){
+      var n = state.completedCount;
+      state.phase = n === 0 ? 'disassembled_pain' : (n >= TARGETS.length ? 'assembled_complete' : (n >= 3 ? 'partial_ready' : 'snapping_tile'));
+    }
+    function snap(pid){
+      var fc = face(pid);
+      if (!fc || state.snapped[pid]) return false;
+      state.snapped[pid] = true;
+      state.order.push(pid);
+      state.selectedPains.push(fc.beforeLabel);
+      state.completedCount = state.order.length;
+      state.lastProcessId = pid;
+      state.roleId = fc.roleId || null;
+      state.history = null;
+      setPhase();
+      CubeEvents.emit('pain_snapped', {
+        processId: pid, roleId: fc.roleId || null, pain: fc.beforeLabel, process: fc.afterLabel,
+        completedCount: state.completedCount, selectedPains: state.selectedPains.slice()
+      });
+      notify();
+      return true;
+    }
+    function disassemble(){
+      if (!state.completedCount) return false;
+      state.history = { order: state.order.slice(), selectedPains: state.selectedPains.slice(), completedCount: state.completedCount, lastProcessId: state.lastProcessId };
+      state.snapped = {}; state.order = []; state.selectedPains = []; state.completedCount = 0; state.lastProcessId = null; state.roleId = null;
+      setPhase();
+      CubeEvents.emit('cube_disassembled', { history: state.history, selectedPains: state.history.selectedPains.slice() });
+      notify();
+      return true;
+    }
+    function remaining(){ return TARGETS.filter(function(p){ return !state.snapped[p]; }); }
+    function setAuto(v){ state.auto = !!v; notify(); }
+    function snapshot(){
+      return { selectedPains: state.selectedPains.slice(), completedCount: state.completedCount, lastProcessId: state.lastProcessId, roleId: state.roleId, phase: state.phase };
+    }
+    return { getState: function(){ return state; }, subscribe: function(fn){ subs.push(fn); }, snap: snap, disassemble: disassemble, remaining: remaining, setAuto: setAuto, snapshot: snapshot };
+  }
+  var cubeGame = useCubePainGame();
+  window.__molgaCubeGame = cubeGame;
+
+  var cubeGameUi = (function initBaGame(){
+    var scene = $('#bsScene'), cubeEl = $('#bsCube'), section = $('#do-posle');
+    if (!scene || !cubeEl || !section) return null;
+    var TARGET_SLOTS = { recruit: [-1, -1, 1], kdp: [1, -1, 1], payroll: [0, 0, 1], talent: [-1, 1, 1], selfservice: [1, 1, 1] };
+    var TARGET_SCATTER = {
+      recruit: { x: -330, y: -172, z: -30, rx: 8, ry: -22 },
+      kdp: { x: 44, y: -232, z: -70, rx: -8, ry: 12 },
+      payroll: { x: 352, y: -58, z: -20, rx: 6, ry: -16 },
+      talent: { x: -300, y: 164, z: -50, rx: -8, ry: 16 },
+      selfservice: { x: 252, y: 214, z: -70, rx: 8, ry: -12 }
+    };
+    var STEP = 112;
+    var rnd = mulberry32(17);
+    var cubies = [];
+    var slotPid = {};
+    BP_FACES.forEach(function(fc){ var sl = TARGET_SLOTS[fc.processId]; slotPid[sl[0] + ',' + sl[1] + ',' + sl[2]] = fc.processId; });
+
+    /* строим 27 кубиков: 5 целевых (текст только на front = боль и back = процесс), ядро, 21 пустой (без текста) */
+    for (var j = -1; j <= 1; j++) for (var i = -1; i <= 1; i++) for (var k = -1; k <= 1; k++){
+      var pid = slotPid[i + ',' + j + ',' + k];
+      var isCore = (i === 0 && j === 0 && k === 0);
+      var el, type;
+      if (pid){
+        var fc = bpFaceByProcess(pid);
+        var proc = bpById(pid);
+        type = 'target';
+        el = document.createElement('button');
+        el.type = 'button'; el.className = 'bs-cubie bs-target' + (k === 1 ? ' k-front' : '');
+        el.setAttribute('data-bs', pid);
+        el.setAttribute('aria-label', fc.num + ' ' + (proc ? proc.title : pid) + ': боль — ' + fc.beforeLabel + '. Нажмите, чтобы защёлкнуть грань');
+        el.innerHTML =
+          '<span class="cf bs-f-front"><span class="bs-tag">До · ' + fc.num + '</span><span class="bs-text">' + escapeHtml(fc.beforeLabel.charAt(0).toUpperCase() + fc.beforeLabel.slice(1)) + '</span></span>' +
+          '<span class="cf bs-f-back"><span class="bs-tag">После · ' + fc.num + '</span><span class="bs-text">' + escapeHtml(fc.afterLabel) + '</span><span class="bs-open">Открыть разбор →</span></span>' +
+          '<span class="cf bs-f-right"></span><span class="cf bs-f-left"></span><span class="cf bs-f-top"></span><span class="cf bs-f-bottom"></span>';
+      } else if (isCore){
+        type = 'core';
+        el = document.createElement('div'); el.className = 'bs-cubie bs-core' + (k === 1 ? ' k-front' : ''); el.setAttribute('aria-hidden', 'true');
+        el.innerHTML = '<span class="cf bs-f-front"></span><span class="cf bs-f-back"></span><span class="cf bs-f-right"></span><span class="cf bs-f-left"></span><span class="cf bs-f-top"></span><span class="cf bs-f-bottom"></span>';
+      } else {
+        type = 'empty';
+        el = document.createElement('div'); el.className = 'bs-cubie bs-empty' + (k === 1 ? ' k-front' : ''); el.setAttribute('aria-hidden', 'true');
+        el.innerHTML = '<span class="cf bs-f-front"></span><span class="cf bs-f-back"></span><span class="cf bs-f-right"></span><span class="cf bs-f-left"></span><span class="cf bs-f-top"></span><span class="cf bs-f-bottom"></span>';
+      }
+      cubeEl.appendChild(el);
+      var c = { el: el, type: type, pid: pid || null, i: i, j: j, k: k, bx: i * STEP, by: j * STEP, bz: k * STEP };
+      if (type === 'target'){ var sc = TARGET_SCATTER[pid]; c.sx = sc.x; c.sy = sc.y; c.sz = sc.z; c.rx0 = sc.rx; c.ry0 = sc.ry; }
+      else if (type === 'core'){ c.sx = 0; c.sy = 0; c.sz = 0; c.rx0 = 0; c.ry0 = 0; }
+      else { var ang = rnd() * Math.PI * 2, rad = 250 + rnd() * 210; c.sx = Math.cos(ang) * rad; c.sy = Math.sin(ang) * (120 + rnd() * 120); c.sz = (rnd() - 0.5) * 180; c.rx0 = (rnd() - 0.5) * 60; c.ry0 = (rnd() - 0.5) * 60; }
+      cubies.push(c);
+    }
+
+    /* ---- визуальный слой (анимация защёлкивания, каскадный отклик) ---- */
+    var v = { e: 0, eFrom: 0, eTarget: 0, eStart: 0, eDur: 450, snaps: {}, unsnaps: {}, raf: 0, running: false };
+    function easeOut(t){ return 1 - Math.pow(1 - t, 3); }
+    function snapT(pid, now){
+      var st = cubeGame.getState();
+      if (st.snapped[pid]){ var s = v.snaps[pid]; return s === undefined ? 1 : clamp((now - s) / 420, 0, 1); }
+      var u = v.unsnaps[pid]; return u === undefined ? 0 : 1 - clamp((now - u) / 420, 0, 1);
+    }
+    function drawCube(now){
+      var ee = easeOut(clamp(v.e, 0, 1));
+      cubeEl.style.transform = 'rotateX(' + (-12 - 6 * ee).toFixed(2) + 'deg) rotateY(' + (10 + 14 * ee).toFixed(2) + 'deg) scale(' + (0.92 + 0.16 * ee).toFixed(3) + ')';
+      var activePid = null, activeT = 0;
+      Object.keys(v.snaps).forEach(function(pid){ var t = (now - v.snaps[pid]) / 420; if (t >= 0 && t < 1){ activePid = pid; activeT = t; } });
+      for (var q = 0; q < cubies.length; q++){
+        var c = cubies[q], x, y, z, rx = 0, ry = 0, sc = 1, op = 1;
+        if (c.type === 'target'){
+          var t = easeOut(snapT(c.pid, now));
+          x = lerp(c.sx, c.bx, t); y = lerp(c.sy, c.by, t); z = lerp(c.sz, c.bz, t);
+          ry = t * 180;
+          if (activePid && activePid !== c.pid){
+            var a = TARGET_SLOTS[activePid];
+            var dist = Math.abs(a[0] - c.i) + Math.abs(a[1] - c.j) + Math.abs(a[2] - c.k);
+            var bt = clamp((activeT - dist * 0.08) / 0.6, 0, 1);
+            z += Math.sin(Math.PI * bt) * (dist <= 2 ? 5 : 2);
+          }
+        } else if (c.type === 'core'){
+          x = c.bx; y = c.by; z = c.bz;
+          sc = 1 + (1 - ee) * 0.16;
+          if (activePid){ z += Math.sin(Math.PI * clamp(activeT, 0, 1)) * 4; }
+        } else {
+          x = lerp(c.sx, c.bx, ee); y = lerp(c.sy, c.by, ee); z = lerp(c.sz, c.bz, ee);
+          rx = c.rx0 * (1 - ee); ry = c.ry0 * (1 - ee);
+          op = 0.3 + 0.55 * ee;
+          if (activePid){ z += Math.sin(Math.PI * clamp(activeT, 0, 1)) * 3; }
+        }
+        var fit = Math.max(0.5, Math.min(1, (scene.clientHeight || 600) / 600));
+        c.el.style.transform = 'translate3d(' + (x * fit).toFixed(1) + 'px,' + (y * fit).toFixed(1) + 'px,' + (z * fit).toFixed(1) + 'px) rotateX(' + rx.toFixed(1) + 'deg) rotateY(' + ry.toFixed(1) + 'deg) scale(' + (sc * fit).toFixed(3) + ')';
+        if (c.type === 'empty') c.el.style.opacity = op.toFixed(2);
+      }
+    }
+    function tick(now){
+      var k = Math.min(1, (now - v.eStart) / v.eDur);
+      v.e = v.eFrom + (v.eTarget - v.eFrom) * k;
+      Object.keys(v.snaps).forEach(function(pid){ if (now - v.snaps[pid] > 440) delete v.snaps[pid]; });
+      Object.keys(v.unsnaps).forEach(function(pid){ if (now - v.unsnaps[pid] > 440) delete v.unsnaps[pid]; });
+      drawCube(now);
+      if (k < 1 || Object.keys(v.snaps).length || Object.keys(v.unsnaps).length){ v.raf = requestAnimationFrame(tick); }
+      else { v.running = false; drawCube(0); }
+    }
+    function kick(){
+      if (reduceMotion || isMobile()){ v.e = v.eTarget; v.snaps = {}; v.unsnaps = {}; drawCube(0); return; }
+      if (v.running) return;
+      v.running = true; requestAnimationFrame(tick);
+    }
+
+    /* ---- UI-элементы ---- */
+    var baCount = $('#baCount'), baBar = $('#baBar'), baDiag = $('#baDiag'), baLink = $('#baLink');
+    var baCtaWrap = $('#baSimCtaWrap'), baCta = $('#baSimCta'), baDis = $('#baDisassemble'), baAll = $('#baSnapAll'), baAutoBtn = $('#baAuto');
+    function targetLabel(fc, proc, snapped){
+      return fc.num + ' ' + (proc ? proc.title : fc.processId) + (snapped ? ': защёлкнуто — ' + fc.afterLabel + '. Нажмите, чтобы открыть разбор в Blueprint' : ': боль — ' + fc.beforeLabel + '. Нажмите, чтобы защёлкнуть грань');
+    }
+    function updateUi(st){
+      var n = st.completedCount;
+      section.setAttribute('data-phase', st.phase);
+      section.setAttribute('data-count', String(n));
+      if (baCount) baCount.textContent = 'Собрано: ' + n + ' / 5';
+      if (baBar) baBar.style.width = (n * 20) + '%';
+      if (baDis){ baDis.disabled = (n === 0); baDis.setAttribute('aria-pressed', (n === 0 && st.history) ? 'true' : 'false'); }
+      if (baAll) baAll.disabled = (n === 5);
+      if (baDiag){
+        var txt;
+        if (n === 0){
+          txt = st.history
+            ? 'Куб разобран. В прошлый раз было собрано: ' + st.history.selectedPains.join(', ') + '. Сравните с новым выбором: нажмите на боль, чтобы защёлкнуть грань.'
+            : 'Диагноз: 5 процессов живут в разрозненных системах и ручных сверках. Нажмите на боль, чтобы защёлкнуть грань.';
+        } else if (n < 3) txt = 'Защёлкнуто ' + n + ' из 5. Нажмите на следующую красную грань — или включите «Собрать всё».';
+        else if (n === 3) txt = 'Контур собран на 60%. Осталось 2 грани — или откройте ИИ-куб под вашу роль.';
+        else if (n === 4) txt = 'Контур собран на 80%. Осталась одна грань.';
+        else txt = 'Контур собран: 5 из 5. Куб собран вокруг ИИ-ядра — откройте Blueprint или ИИ-куб под вашу роль.';
+        baDiag.textContent = txt;
+      }
+      if (baLink){
+        if (n > 0 && st.lastProcessId){
+          var fc = bpFaceByProcess(st.lastProcessId);
+          baLink.hidden = false;
+          baLink.innerHTML = '<span>' + escapeHtml(fc.beforeLabel) + '</span><span class="bs-link-arrow" aria-hidden="true">→</span><span>' + escapeHtml(fc.afterLabel) + '</span>' +
+            (fc.product ? '<span class="bs-link-prod">· ' + escapeHtml(fc.product) + '</span>' : '') +
+            '<button type="button" class="bs-link-open" data-open-bp="' + st.lastProcessId + '">Открыть разбор в Blueprint →</button>';
+        } else { baLink.hidden = true; baLink.innerHTML = ''; }
+      }
+      if (baCtaWrap && baCta){
+        if (n >= 3){
+          baCtaWrap.hidden = false;
+          baCta.textContent = n === 5 ? 'Открыть ИИ-куб с собранным набором →'
+            : (n === 4 ? 'Контур собран на 80% — открыть ИИ-куб под вашу роль →' : 'Контур собран на 60% — открыть ИИ-куб под вашу роль →');
+        } else { baCtaWrap.hidden = true; }
+      }
+      if (baAutoBtn) baAutoBtn.setAttribute('aria-pressed', st.auto ? 'true' : 'false');
+    }
+
+    /* ---- подписка стора: запускает визуал + UI ---- */
+    var prevSnapped = {}, prevCount = 0;
+    cubeGame.subscribe(function(st){
+      var now = (window.performance && performance.now) ? performance.now() : Date.now();
+      Object.keys(st.snapped).forEach(function(pid){ if (!prevSnapped[pid]) v.snaps[pid] = now; });
+      Object.keys(prevSnapped).forEach(function(pid){ if (!st.snapped[pid]) v.unsnaps[pid] = now; });
+      v.eFrom = v.e; v.eTarget = st.completedCount / 5; v.eStart = now; v.eDur = st.completedCount < prevCount ? 650 : 450;
+      prevSnapped = {}; Object.keys(st.snapped).forEach(function(p){ prevSnapped[p] = true; });
+      prevCount = st.completedCount;
+      cubies.forEach(function(c){
+        if (c.type !== 'target') return;
+        var fc = bpFaceByProcess(c.pid);
+        var sn = !!st.snapped[c.pid];
+        c.el.classList.toggle('is-snapped', sn);
+        c.el.setAttribute('aria-label', targetLabel(fc, bpById(c.pid), sn));
+      });
+      updateUi(st);
+      kick();
+    });
+
+    /* ---- действия ---- */
+    var snapAllTimer = null, autoTimer = null, paused = false;
+    function isPaused(){ return paused || (bpEl && !bpEl.hidden); }
+    function stopAutoIfOn(){
+      var st = cubeGame.getState();
+      if (st.auto){ cubeGame.setAuto(false); clearTimeout(autoTimer); autoTimer = null; }
+    }
+    function manualSnap(pid){ stopAutoIfOn(); if (snapAllTimer){ clearTimeout(snapAllTimer); snapAllTimer = null; } cubeGame.snap(pid); }
+    function snapAll(){
+      stopAutoIfOn();
+      if (snapAllTimer) return;
+      var rem = cubeGame.remaining(); if (!rem.length) return;
+      var idx = 0;
+      (function nextStep(){
+        if (isPaused()){ snapAllTimer = setTimeout(nextStep, 250); return; }
+        if (idx >= rem.length){ snapAllTimer = null; return; }
+        cubeGame.snap(rem[idx++]);
+        snapAllTimer = setTimeout(nextStep, 600);
+      })();
+    }
+    function autoStep(){
+      autoTimer = null;
+      if (!cubeGame.getState().auto) return;
+      if (isPaused()){ autoTimer = setTimeout(autoStep, 300); return; }
+      var rem = cubeGame.remaining();
+      if (rem.length){ cubeGame.snap(rem[0]); autoTimer = setTimeout(autoStep, 1100); return; }
+      autoTimer = setTimeout(function(){
+        autoTimer = null;
+        if (!cubeGame.getState().auto) return;
+        if (isPaused()){ autoStep(); return; }
+        cubeGame.disassemble();
+        autoTimer = setTimeout(autoStep, 1600);
+      }, 2400);
+    }
+    function toggleAuto(){
+      var st = cubeGame.getState();
+      if (st.auto){ cubeGame.setAuto(false); clearTimeout(autoTimer); autoTimer = null; }
+      else {
+        if (snapAllTimer){ clearTimeout(snapAllTimer); snapAllTimer = null; }
+        cubeGame.setAuto(true);
+        autoTimer = setTimeout(autoStep, 500);
+      }
+    }
+    function handoffToSim(){
+      var st = cubeGame.getState();
+      var snap = { selectedPains: st.selectedPains.slice(), completedCount: st.completedCount, lastProcessId: st.lastProcessId, roleId: st.roleId };
+      window.MOLGA_STATE = window.MOLGA_STATE || {};
+      window.MOLGA_STATE.cubeGame = snap;
+      CubeEvents.emit('simulator_handoff', { source: 'cube_game', selectedPains: snap.selectedPains, completedCount: snap.completedCount, lastProcessId: snap.lastProcessId, roleId: snap.roleId });
+      var qs = '?count=' + encodeURIComponent(snap.completedCount)
+        + (snap.lastProcessId ? '&processId=' + encodeURIComponent(snap.lastProcessId) : '')
+        + (snap.roleId ? '&roleId=' + encodeURIComponent(snap.roleId) : '')
+        + '&pains=' + encodeURIComponent(JSON.stringify(snap.selectedPains));
+      window.location.href = '/molga-site/ai-cube/' + qs;
+    }
+    function openFromGame(pid){
+      var st = cubeGame.getState();
+      CubeEvents.emit('overlay_opened_from_game', { processId: pid, completedCount: st.completedCount, lastProcessId: st.lastProcessId, selectedPains: st.selectedPains.slice() });
+      openBlueprint(pid, 'after');
+    }
+
+    /* ---- события UI ---- */
+    cubeEl.addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('.bs-target') : null; if (!b) return;
+      var pid = b.getAttribute('data-bs');
+      if (cubeGame.getState().snapped[pid]) openFromGame(pid); else manualSnap(pid);
+    });
+    if (baLink) baLink.addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('[data-open-bp]') : null; if (!b) return;
+      openFromGame(b.getAttribute('data-open-bp'));
+    });
+    if (baAll) baAll.addEventListener('click', snapAll);
+    if (baDis) baDis.addEventListener('click', function(){ stopAutoIfOn(); if (snapAllTimer){ clearTimeout(snapAllTimer); snapAllTimer = null; } cubeGame.disassemble(); });
+    if (baAutoBtn) baAutoBtn.addEventListener('click', toggleAuto);
+    if (baCta) baCta.addEventListener('click', handoffToSim);
+    /* пауза авто-демо при наведении/фокусе на сцене (открытый оверлей учитывается в isPaused) */
+    scene.addEventListener('mouseenter', function(){ paused = true; });
+    scene.addEventListener('mouseleave', function(){ paused = false; });
+    scene.addEventListener('focusin', function(){ paused = true; });
+    scene.addEventListener('focusout', function(){ paused = false; });
+
+    /* ---- стартовое состояние ---- */
+    updateUi(cubeGame.getState());
+    drawCube(0);
+    return { game: cubeGame };
+  })();
+
+})();</script><script>/* v14 N: «Обсудить такой переход» — передаёт сценарий «До / После» в контекст заявки */
+(function(){
+  var btn = document.getElementById('baDiscuss'); if (!btn) return;
+  btn.addEventListener('click', function(){
+    var parts = [], link = document.getElementById('baLink');
+    if (link && !link.hidden){
+      Array.prototype.forEach.call(link.querySelectorAll('span'), function(s){
+        if (s.classList.contains('bs-link-arrow')) return;
+        var t = s.textContent.replace(/^·\s*/, '').trim();
+        if (t) parts.push(t);
+      });
+    }
+    var cnt = (document.getElementById('baCount') || {}).textContent || '';
+    var summary = parts.length ? ('До / После: ' + parts.join(' → ')) : ('До / После: ' + (cnt ? cnt.replace('Собрано:', 'собрано') : 'переход от разрозненных процессов к собранному контуру'));
+    if (window.MolgaInquiry) window.MolgaInquiry.set({ source: 'before-after', items: parts, summary: summary });
+  });
+})();</script>
+    <script defer src="/molga-site/assets/shell.js"></script>
+    <script>window.__MOLGA_ANALYTICS__ = { ymId: "", ga4Id: "" }; window.__MOLGA_LEAD_CONFIG__ = window.__MOLGA_LEAD_CONFIG__ || { endpoint: "", demo: true };</script>
+    <script defer src="/molga-site/assets/consent.js"></script>
+  </body>
+</html>

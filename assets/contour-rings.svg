@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+<g stroke="#8FB8F0" stroke-width="1">
+<circle cx="820" cy="400" r="150" stroke-opacity="0.18"/>
+<circle cx="820" cy="400" r="235" stroke-opacity="0.13" stroke-dasharray="3 10"/>
+<circle cx="820" cy="400" r="330" stroke-opacity="0.08"/>
+<circle cx="820" cy="400" r="285" stroke-opacity="0.22" stroke-width="6" stroke-dasharray="1.5 17"/>
+<circle cx="820" cy="115" r="24" stroke-opacity="0.22"/>
+<path d="M820 50V750" stroke-opacity="0.08"/>
+<path d="M470 400H1190" stroke-opacity="0.08"/>
+<path d="M560 140L1090 680" stroke-opacity="0.06"/>
+<path d="M1090 140L560 680" stroke-opacity="0.06"/>
+</g>
+<g fill="#9CC0F0" fill-opacity="0.6">
+<circle cx="820" cy="165" r="2.5"/><circle cx="820" cy="635" r="2.5"/>
+<circle cx="585" cy="400" r="2.5"/><circle cx="1055" cy="400" r="2.5"/>
+<circle cx="654" cy="234" r="2"/><circle cx="986" cy="566" r="2"/>
+</g>
+</svg>

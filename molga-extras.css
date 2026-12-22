@@ -1,0 +1,153 @@
+/* ==========================================================================
+   MOLGA — доп. стили Этапа 3 (формы и заявки).
+   Подключается ПОСЛЕ home-v14.css на всех страницах (BaseLayout, PageLayout).
+   Здесь только то, чего нет в прототипе v14:
+   - .hp-field      — honeypot-поле (ловушка для ботов, вне экрана);
+   - .form-consent  — чекбокс согласия 152-ФЗ (тёмный фон #leadForm и светлый #quickForm);
+   - .form-error    — сообщение об ошибке отправки заявки;
+   - состояние кнопки «Отправляем…».
+   ========================================================================== */
+
+/* --- Honeypot: скрыт от людей, скринридеров и Tab, но остаётся в DOM для ботов --- */
+.hp-field{
+  position:absolute !important;
+  left:-9999px !important;
+  top:auto !important;
+  width:1px !important;
+  height:1px !important;
+  margin:0 !important;
+  padding:0 !important;
+  overflow:hidden !important;
+  clip:rect(0 0 0 0) !important;
+  clip-path:inset(50%) !important;
+  white-space:nowrap !important;
+  border:0 !important;
+  opacity:0 !important;
+  pointer-events:none !important;
+}
+
+/* --- Чекбокс согласия 152-ФЗ: базовый вид (тёмный фон, форма #leadForm) --- */
+.form-consent{
+  display:flex !important;
+  flex-direction:row !important;
+  align-items:flex-start !important;
+  gap:10px !important;
+  box-sizing:border-box;
+  width:100%;
+  min-height:44px;            /* тап-цель по высоте ≥ 44px */
+  margin:0;
+  padding:8px 0;
+  font-family:var(--font, 'Golos Text', system-ui, -apple-system, 'Segoe UI', sans-serif);
+  font-size:14px;
+  line-height:1.45;
+  font-weight:400 !important;
+  letter-spacing:0;
+  color:#DCE8FA;              /* контраст к тёмному фону ~12:1 */
+  text-align:left;
+  text-transform:none;
+  cursor:pointer;
+  user-select:none;
+}
+.form-consent input[type="checkbox"]{
+  flex:0 0 auto;
+  box-sizing:border-box !important;
+  width:24px !important;
+  height:24px !important;
+  min-width:24px !important;
+  min-height:24px !important;
+  margin:0 !important;
+  padding:0 !important;
+  border-radius:5px !important;
+  box-shadow:none !important;
+  accent-color:#2F86E0;
+  cursor:pointer;
+  appearance:auto;
+  -webkit-appearance:checkbox;
+}
+.form-consent input[type="checkbox"]:focus-visible{
+  outline:2px solid #9CC0F0;
+  outline-offset:3px;
+  box-shadow:0 0 0 4px rgba(47,123,255,.32) !important;
+}
+.form-consent > span{ display:inline; min-width:0; }
+.form-consent a{
+  color:#9CC0F0;              /* контраст к тёмному фону ~8:1 */
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+.form-consent a:hover{ color:#FFFFFF; }
+.form-consent a:focus-visible{ outline:2px solid #9CC0F0; outline-offset:2px; border-radius:3px; }
+
+/* Точечно перебиваем правила прототипа .cta-form label / input (home-v14.css) */
+.cta-v13 .cta-form label.form-consent,
+.cta-form label.form-consent{
+  color:#DCE8FA !important;
+  font-size:14px !important;
+  font-weight:400 !important;
+  line-height:1.45 !important;
+}
+.cta-v13 .cta-form .form-consent input[type="checkbox"],
+.cta-form .form-consent input[type="checkbox"]{
+  width:24px !important;
+  min-width:24px !important;
+  padding:0 !important;
+  border:0 !important;
+  background:transparent !important;
+}
+.cta-v13 .cta-form .form-consent input[type="checkbox"]:focus{
+  box-shadow:none !important;
+  border-color:transparent !important;
+}
+
+/* --- Чекбокс согласия в мини-форме #quickForm (светлый фон #F4F7FC в модалке) --- */
+.quick-form .form-consent{
+  color:#2A3646;              /* контраст к #F4F7FC ~11:1 */
+  padding:4px 0;
+}
+.quick-form .form-consent input[type="checkbox"]{
+  accent-color:#0E52A8;
+}
+.quick-form .form-consent input[type="checkbox"]:focus-visible{
+  outline-color:#0E52A8;
+  box-shadow:0 0 0 4px rgba(0,112,192,.2) !important;
+}
+.quick-form .form-consent a{
+  color:#0B4EA2;              /* тёмно-синий на светлом: контраст ~7:1 */
+}
+.quick-form .form-consent a:hover{ color:#00367B; }
+.quick-form .form-consent a:focus-visible{ outline-color:#0E52A8; }
+
+/* --- Сообщение об ошибке отправки --- */
+.form-error{
+  margin:0;
+  padding:10px 12px;
+  border-radius:10px;
+  border:1px solid rgba(255,128,136,.6);
+  background:rgba(237,27,35,.2);
+  color:#FFD9DB;              /* светло-розовый на тёмно-красном: контраст > 10:1 */
+  font-size:14px;
+  line-height:1.45;
+  font-weight:600;
+}
+.form-error[hidden]{ display:none !important; }
+.quick-form .form-error{
+  border-color:#F0A8A8;
+  background:#FDECEC;
+  color:#9B1C1C;              /* тёмно-красный на светло-розовом: контраст ~6.5:1 */
+}
+
+/* --- Кнопка в состоянии отправки (disabled) --- */
+.cta-form .btn[disabled],
+.modal-side-actions .btn[disabled],
+.btn[aria-busy="true"]{
+  opacity:.72;
+  cursor:progress;
+}
+
+/* a11y: ссылки в тексте (источники/контакты на кейсах) — подчёркивание, чтобы ссылка различалась не только цветом */
+p.muted a, .muted a { text-decoration: underline; text-underline-offset: 2px; }
+
+/* Десктоп: пока отложенный 3D-бандл ещё не загрузился, CSS-фолбэк-куб (.stage) не показываем —
+   иначе при обновлении страницы на 0,5–1 с мелькает сине-белый куб (баг из баг.mp4).
+   Класс hero-pending ставит inline-загрузчик в index.astro и снимает его, когда 3D готов (или при ошибке загрузки). */
+.hero-visual.hero-pending .stage { display: none !important; }

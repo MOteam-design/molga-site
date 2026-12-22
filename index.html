@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+<title>Автоматизация HR-процессов и поддержка SAP HCM — MOLGA Consulting</title>
+<meta name="description" content="Поддерживаем и локализуем SAP HCM, переводим HR на российские платформы: 1С:ЗУП, КЭДО, ИИ в HR. С 2006 года, 250+ проектов. Обсудим вашу задачу.">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOLGA Consulting">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Автоматизация HR-процессов и поддержка SAP HCM — MOLGA Consulting">
+<meta property="og:description" content="Поддерживаем и локализуем SAP HCM, переводим HR на российские платформы: 1С:ЗУП, КЭДО, ИИ в HR. С 2006 года, 250+ проектов. Обсудим вашу задачу.">
+
+<meta property="og:image" content="https://www.molga.ru/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MOLGA Consulting — HR-консалтинг и автоматизация HR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Автоматизация HR-процессов и поддержка SAP HCM — MOLGA Consulting">
+<meta name="twitter:description" content="Поддерживаем и локализуем SAP HCM, переводим HR на российские платформы: 1С:ЗУП, КЭДО, ИИ в HR. С 2006 года, 250+ проектов. Обсудим вашу задачу.">
+<meta name="twitter:image" content="https://www.molga.ru/assets/og-image.jpg">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.molga.ru/#organization","name":"MOLGA Consulting","legalName":"ООО «МОЛГА Консалтинг»","url":"https://www.molga.ru/","logo":"https://www.molga.ru/assets/logo.png","email":"molga@molga.ru","telephone":"+7 495 926-98-07","foundingDate":"2006","address":{"@type":"PostalAddress","postalCode":"117105","addressLocality":"Москва","streetAddress":"Варшавское шоссе, д. 1, стр. 1–2, БЦ «W-Plaza»","addressCountry":"RU"},"sameAs":["https://vk.com/molga_consulting"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.molga.ru/#website","url":"https://www.molga.ru/","name":"MOLGA Consulting","inLanguage":"ru-RU","publisher":{"@id":"https://www.molga.ru/#organization"}}</script>
+
+    <link rel="icon" type="image/svg+xml" href="/molga-site/assets/favicon.svg">
+
+    
+    <link rel="preload" href="/molga-site/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/molga-site/fonts/golos-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/molga-site/fonts/golos-text.css">
+    
+    <link rel="stylesheet" href="/molga-site/home-v14.css">
+    
+    <link rel="stylesheet" href="/molga-site/molga-extras.css?v=20261221b">
+    <link rel="stylesheet" href="/molga-site/assets/consent.css">
+
+    
+    <script defer src="/molga-site/assets/searchTaxonomy.js"></script>
+    <script defer src="/molga-site/assets/inquiry-context.js"></script>
+  <style>:root{--brand-navy: #00367b;--brand-red: #ed1b23;--brand-red-text: #c4161c;--brand-white: #ffffff;--brand-light-blue: #eaf1fb;--brand-light-grey: #f4f6f8;--brand-text: #1b2430;--brand-grey: #5b6472;--brand-lines: #dde3ea;--brand-accent-blue: #0070c0;--brand-dark-bg: #020b1e;--brand-dark-top: #0e2b44;--brand-font: "Golos Text", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;--brand-focus: 0 0 0 3px rgba(0, 112, 192, .55)}
+</style></head>
+  <body>
+    
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+<header class="site-header">
+  <a class="logo-chip" href="#hero" aria-label="MOLGA Consulting — наверх"><img src="assets/logo.png" alt="MOLGA Consulting"></a>
+  <nav class="nav" aria-label="Главное меню">
+    <div class="nav-item mega-wrap" id="megaWrap">
+      <button type="button" class="nav-link mega-btn" id="megaBtn" aria-expanded="false" aria-controls="megaMenu" aria-haspopup="true">Услуги <span class="mega-caret" aria-hidden="true">▾</span></button>
+      <div class="mega-menu" id="megaMenu" hidden>
+        <div class="mega-inner">
+          <div class="mega-tabs" role="tablist" aria-label="Разделы меню">
+            <button type="button" class="mega-tab is-on" role="tab" aria-selected="true" data-mtab="tasks" id="megaTabTasks">По задачам</button>
+            <button type="button" class="mega-tab" role="tab" aria-selected="false" data-mtab="method" id="megaTabMethod">Методология MOLGA</button>
+          </div>
+          <div class="mega-panel" id="megaPanelTasks" role="tabpanel" aria-labelledby="megaTabTasks">
+            <div class="mega-tasks" id="megaTasks"></div>
+            <p class="mega-foot-note">Не нашли задачу? <button type="button" class="mega-search-link" id="megaSearchOpen">Открыть поиск по сайту (Ctrl+K)</button></p>
+          </div>
+          <div class="mega-panel" id="megaPanelMethod" role="tabpanel" aria-labelledby="megaTabMethod" hidden>
+          <p class="mega-kicker">6 направлений</p>
+          <div class="mega-grid">
+            <a class="mega-item" href="services/avtomatizatsiya-hr-protsessov/"><span class="mega-num">01</span><span class="mega-name">Автоматизация HR-процессов</span><span class="mega-desc">Нанять, КЭДО, расчёты, таланты, сервисы — 5 процессов</span></a>
+            <a class="mega-item" href="services/importozameshchenie/"><span class="mega-num">02</span><span class="mega-name">Российские решения и импортозамещение</span><span class="mega-desc">Поэтапный переход без остановки контура</span></a>
+            <a class="mega-item" href="solutions/sap-hcm/"><span class="mega-num">03</span><span class="mega-name">Поддержка и локализация SAP HCM</span><span class="mega-desc">Ноты под законы РФ, SLA, развитие</span></a>
+            <a class="mega-item" href="services/consulting-transformation/"><span class="mega-num">04</span><span class="mega-name">Бизнес-консалтинг и HR-трансформация</span><span class="mega-desc">Зрелость, процессы, ОЦО, оргдизайн, DEX</span></a>
+            <a class="mega-item" href="solutions/products/"><span class="mega-num">05</span><span class="mega-name">Продукты MOLGA — HR Room</span><span class="mega-desc">Готовые модули и линейка HRroom</span></a>
+            <a class="mega-item" href="services/ai-in-hr/"><span class="mega-num">06</span><span class="mega-name">ИИ в HR-процессах</span><span class="mega-desc">Прикладной ИИ и контроль человека</span></a>
+          </div>
+          <div class="mega-method-links" aria-label="Методология MOLGA"><a href="#services">HR-куб · 6 граней</a><a href="services/consulting-transformation/#dex">DEX — цифровой опыт</a><a href="services/avtomatizatsiya-hr-protsessov/upravlenie-talantami/">skills-first</a><a href="ai-cube/">ИИ-куб: симулятор</a><a href="cube-game/">До / После: HR-куб</a></div>
+          <a class="mega-all" href="#services" id="megaAll">Все услуги →</a><button type="button" class="bp-link-btn js-bp-open">Blueprint: 5 процессов →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#solutions">Решения</a>
+    <a href="#clients">Клиенты</a>
+    <a href="#partners">Партнёры</a>
+    <div class="nav-item about-wrap" id="aboutWrap">
+      <button type="button" class="nav-link about-btn" id="aboutBtn" aria-expanded="false" aria-controls="aboutMenu" aria-haspopup="true">О компании <span class="mega-caret" aria-hidden="true">▾</span></button>
+      <div class="about-menu" id="aboutMenu" hidden>
+        <a href="about/">О компании</a>
+        <a href="about/values/">Ценности компании</a>
+        <a href="about/leadership/">Руководство</a>
+        <a href="about/careers/">Карьера</a>
+      </div>
+    </div>
+    <a href="news/">Новости</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+
+  <div class="mini-cube-wrap" id="miniCubeWrap" aria-hidden="true">
+    <div class="mini-cube"><div class="mc-inner" id="miniCubeInner">
+      <span class="mc-face mc-front"></span><span class="mc-face mc-back"></span><span class="mc-face mc-right"></span>
+      <span class="mc-face mc-left"></span><span class="mc-face mc-top"></span><span class="mc-face mc-bottom"></span>
+    </div></div>
+    <span class="mc-label" id="miniCubeLabel"></span>
+  </div>
+
+  <div class="header-right">
+    <div class="site-search" id="siteSearch">
+      <button type="button" class="search-btn" id="searchBtn" aria-label="Поиск по сайту" aria-haspopup="dialog" aria-controls="searchModal" title="Поиск (Ctrl+K)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M15.5 15.5 L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+      </button>
+    </div>
+    <a class="m-call" id="mCall" href="tel:+74959269807" aria-label="Позвонить">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2.2 2A16 16 0 0 1 3 6.2 2 2 0 0 1 5 4z"></path></svg>
+    </a>
+    <a class="phone" href="tel:+74959269807">+7 (495) 926-98-07</a>
+    <a class="btn btn-primary btn-sm" href="#form">Получить консультацию</a>
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu" type="button">☰</button>
+  </div>
+</header>
+
+  <main id="main">
+    <section class="hero" id="hero" data-surface="anchor" aria-label="Первый экран">
+    <div class="hero-backdrop" aria-hidden="true">
+      <div class="hero-vignette"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-coreglow"></div>
+      <div class="hero-rings"></div>
+      <div class="hero-noise"></div>
+    </div>
+    <canvas class="hr-cube-fx hero-fx-base" id="heroFxBase" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="kicker"><span class="kicker-sq"></span>MOLGA Consulting · с 2006 года · 250+ проектов</p>
+        <h1>Люди, процессы, платформы.<br>Создаём интеллектуальные <span class="h1-grad">HR-системы</span></h1>
+        <p class="lead">Собираем кадровый контур, расчёт и сервисы сотрудников под масштаб бизнеса — бесшовно для сотрудника, управляемо для HR. Импортозамещение, SAP HCM, 1С:ЗУП, интеграции, миграции и ИИ под контролем человека.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#builderModal" id="btnBuild" data-open-builder>Собрать мой HR-куб — диагностика за 5 рабочих дней</a>
+          <a class="btn btn-ghost btn-lg" href="#cases">Смотреть кейсы</a>
+        </div>
+        <div class="hero-stats" aria-label="Опыт MOLGA">
+          <p class="hero-stat"><span class="hero-stat-num">с 2006 года</span><span class="hero-stat-cap">внедряем HR-технологии</span></p>
+          <p class="hero-stat"><span class="hero-stat-num">250+ проектов</span><span class="hero-stat-cap">внедрение и развитие HR-систем</span></p>
+        </div>
+      </div>
+      <div class="hero-visual" id="heroVisual">
+        <canvas class="hero-canvas" id="heroCanvasT" aria-hidden="true"></canvas>
+        <div class="stage" id="heroStage" aria-hidden="true"></div>
+      </div>
+    </div>
+    <canvas class="hr-cube-fx hero-fx-glints" id="heroFxGlints" aria-hidden="true"></canvas>
+    <a class="hero-scroll" href="#services" aria-label="Листайте вниз — к услугам">
+      <span>Листайте вниз</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"></path></svg>
+    </a>
+  </section>
+
+  <!-- ================= УСЛУГИ: архитектура услуг и решений (инфографика с HR-кубом) ================= -->
+    <section class="sec services srv-arch-sec" id="services" data-surface="anchor" aria-label="Услуги">
+    <div class="bg-contour" aria-hidden="true"></div>
+    <div class="section-inner">
+      <div class="srv-arch" id="srvArch">
+        <div class="srv-arch-head">
+          <p class="section-kicker">Услуги и решения · Контур HR-куба</p>
+          <h2 class="section-title">Архитектура услуг и решений MOLGA</h2>
+          <p class="section-sub">Интегрированная экосистема из 6 ключевых граней: выберите направление, чтобы перейти к процессам и симулятору</p>
+        </div>
+
+        <div class="srv-arch-cube" aria-hidden="true">
+          <div class="arch-scene">
+            <div class="arch-cube" id="archCube"></div>
+          </div>
+        </div>
+
+        <svg class="srv-lines" id="srvLines" aria-hidden="true"></svg>
+        <span class="srv-node" data-node="0">01</span>
+        <span class="srv-node" data-node="1">02</span>
+        <span class="srv-node" data-node="2">03</span>
+        <span class="srv-node" data-node="3">04</span>
+        <span class="srv-node" data-node="4">05</span>
+        <span class="srv-node" data-node="5">06</span>
+
+        <a class="arch-card" data-face="0" href="services/avtomatizatsiya-hr-protsessov/">
+          <span class="arch-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5"></rect><rect x="4" y="13" width="7" height="7" rx="1.5"></rect><path d="M13 16.5h7M16.5 13v7"></path></svg>Грань 01 · Автоматизация</span>
+          <h3>Автоматизация HR-процессов</h3>
+          <p>Сквозной контур найма, КЭДО, расчётов, развития на базе навыков и сервисов сотрудников с прикладным ИИ и переходом в 5 процессов.</p>
+          <span class="arch-more">Раскрыть грань →</span>
+        </a>
+        <a class="arch-card" data-face="1" href="services/importozameshchenie/">
+          <span class="arch-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h14M15 5l3 3-3 3M20 16H6M9 13l-3 3 3 3"></path></svg>Грань 02 · Импортозамещение</span>
+          <h3>Российские решения и импортозамещение</h3>
+          <p>Поэтапный перенос с SAP HCM на 1С, VK, Websoft, Mirapolis, БОСС и «Галактику» без остановки контура.</p>
+          <span class="arch-more">Раскрыть грань →</span>
+        </a>
+        <a class="arch-card" data-face="2" href="solutions/sap-hcm/">
+          <span class="arch-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>Грань 03 · Поддержка</span>
+          <h3>Поддержка и локализация SAP HCM</h3>
+          <p>Сопровождение по SLA, обновления под законодательство РФ и развитие системы.</p>
+          <span class="arch-more">Раскрыть грань →</span>
+        </a>
+        <a class="arch-card" data-face="3" href="services/consulting-transformation/">
+          <span class="arch-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="12" r="3"></circle></svg>Грань 04 · Консалтинг</span>
+          <h3>Бизнес-консалтинг и HR-трансформация</h3>
+          <p>Цифровая зрелость, дизайн процессов, ОЦО, оценка компетенций и вовлечённости.</p>
+          <span class="arch-more">Раскрыть грань →</span>
+        </a>
+        <a class="arch-card" data-face="4" href="solutions/products/">
+          <span class="arch-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"></rect><path d="M3 9h18M8 14h4M8 17h7"></path></svg>Грань 05 · Платформа</span>
+          <h3>Продукты MOLGA — HR Room</h3>
+          <p>HR Room, КЭДО, заказная разработка сервисов и продуктов под клиентов, интеграции и миграции.</p>
+          <span class="arch-more">Раскрыть грань →</span>
+        </a>
+        <a class="arch-card" data-face="5" href="services/ai-in-hr/">
+          <span class="arch-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"></rect><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"></path><rect x="10.5" y="10.5" width="3" height="3" fill="currentColor" stroke="none"></rect></svg>Грань 06 · Интеллект</span>
+          <h3>ИИ в HR-процессах</h3>
+          <p>HR-бот, проверка расчётов, подсказки по документам. Итоговое решение остаётся за человеком.</p>
+          <span class="arch-more">Раскрыть грань →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= РЕШЕНИЯ (сетка 4×3, фильтры по контурам) ================= -->
+    <section class="sec solutions" id="solutions" data-surface="anchor" aria-label="Решения">
+    <div class="bg-contour" aria-hidden="true"></div>
+    <div class="section-inner">
+      <p class="section-kicker">Решения</p>
+      <h2 class="section-title">Платформы и решения, с которыми работаем</h2>
+      <p class="section-sub">Выберите решение — откроется отдельная страница с описанием, модулями и связкой с процессами.</p>
+      <div class="sol-filters" id="solFilters" role="group" aria-label="Фильтр по контурам">
+        <button type="button" class="chip is-on" data-contour="all">Все</button>
+        <button type="button" class="chip" data-contour="legacy">Наследие и поддержка</button>
+        <button type="button" class="chip" data-contour="russian-core">Российские ядра</button>
+        <button type="button" class="chip" data-contour="talent-wfm">Таланты и WFM</button>
+        <button type="button" class="chip" data-contour="product">Продуктовый слой</button>
+      </div>
+      <div class="sol-grid-v13" id="solGrid">
+        <a class="sol-card sol-card--legacy" data-contour="legacy" href="solutions/sap-hcm/">
+          <span class="sol-card-top"><span class="sol-badge">SAP</span><span class="sol-count">8 модулей</span></span>
+          <h3>SAP HCM</h3>
+          <p>Поддержка, локализация, собственные ноты РФ, ОЦО</p>
+          <span class="sol-foot"><span class="sol-tags"><span># Локализация</span><span># SLA</span></span><span class="sol-open">Открыть →</span></span>
+        </a>
+        <a class="sol-card sol-card--legacy" data-contour="legacy" href="solutions/successfactors/">
+          <span class="sol-card-top"><span class="sol-badge">SAP</span><span class="sol-count">5 процессов</span></span>
+          <h3>SAP SuccessFactors</h3>
+          <p>Облачные HR-контуры, развитие и интеграция</p>
+          <span class="sol-foot"><span class="sol-tags"><span># Cloud</span><span># Экспертиза</span></span><span class="sol-open">Открыть →</span></span>
+        </a>
+        <a class="sol-card sol-card--russian-core" data-contour="russian-core" href="solutions/galaktika/">
+          <span class="sol-card-top"><span class="sol-badge">ГК</span><span class="sol-count">КЭДО</span></span>
+          <h3>Галактика ERP HR</h3>
+          <p>Масштабное импортозамещение, ОТиЗ, кадры и расчёт</p>
+          <span class="sol-foot"><span class="sol-tags"><span># Реестр ПО</span><span># Крупный штат</span></span><span class="sol-open">Открыть →</span></span>
+        </a>
+        <a class="sol-card sol-card--russian-core" data-contour="russian-core" href="solutions/boss/">
+          <span class="sol-card-top"><span class="sol-badge">БС</span><span class="sol-count">8 модулей</span></span>
+          <h3>БОСС</h3>
+          <p>Российское HCM-ядро, регламентированный учёт</p>
+          <span class="sol-foot"><span class="sol-tags"><span># Импортозамещение</span><span># Кадры</span></span><span class="sol-open">Открыть →</span></span>
+        </a>
+        <a class="sol-card sol-card--russian-core" data-contour="russian-core" href="solutions/websoft/">
+          <span class="sol-card-top"><span class="sol-badge">WS</span><span class="sol-count">8 модулей</span></span>
+          <h3>Websoft HCM</h3>
+          <p>Комплексное обучение, подбор, адаптация и портал</p>
+          <span class="sol-foot"><span class="sol-tags"><span># Развитие</span><span># Обучение</span></span><span class="sol-open">Открыть →</span></span>
+        </a>
+        <a class="sol-card sol-card--russian-core" data-contour="russian-core" href="solutions/vk-people-hub-talent/">
+          <span class="sol-card-top"><span class="sol-badge">VK</span><span class="sol-count">КЭДО</span></span>
+          <h3>VK People Hub Talent</h3>
+          <p>Управление талантами, оценка, профили, коммуникация</p>
+          <span class="sol-foot"><span class="sol-tags"><span># Таланты</span><span># UX</span></span><span class="sol-open">Открыть →</span></span>
+        </a>
+        <a class="sol-card sol-card--russian-core" data-contour="russian-core" href="solutions/1c-zup/">
+          <span class="sol-card-top"><span class="sol-badge">1С</span><span class="sol-count">ЗУП · HR</span></span>
+          <h3>1С:ЗУП / HR</h3>
+          <p>Зарплата и кадровый учёт: расчёт, кадры, отчётность</p>
+          <span class="sol-foot"><span class="sol-tags"><span># Зарплата</span><span># Кадры</span></span><span class="sol-open">Открыть →</span></span>
+        </a>
+        <a class="sol-card sol-card--talent-wfm" data-contour="talent-wfm" href="solutions/mirapolis/">
+          <span class="sol-card-top"><span class="sol-badge">MR</span><span class="sol-count">5 процессов</span></span>
+          <h3>Mirapolis</h3>
+          <p>Управление талантами, дистанционное обучение, СДО</p>
+          <span class="sol-foot"><span class="sol-tags"><span># СДО</span><span># Резерв</span></span><span class="sol-open">Открыть →</span></span>
+        </a>
+        <a class="sol-card sol-card--talent-wfm" data-contour="talent-wfm" href="solutions/workforce-management/">
+          <span class="sol-card-top"><span class="sol-badge">WFM</span><span class="sol-count">5 процессов</span></span>
+          <h3>Workforce management</h3>
+          <p>Планирование смен, учёт рабочего времени, графики</p>
+          <span class="sol-foot"><span class="sol-tags"><span># Табель</span><span># Смены</span></span><span class="sol-open">Открыть →</span></span>
+        </a>
+        <a class="sol-card sol-card--product" data-contour="product" href="solutions/avtomatizatsiya-kadrovogo-elektronnogo-dokumentooborota/">
+          <span class="sol-card-top"><span class="sol-badge">КЭДО</span><span class="sol-count">5 процессов</span></span>
+          <h3>Автоматизация КЭДО</h3>
+          <p>Переход на безбумажный кадровый документооборот</p>
+          <span class="sol-foot"><span class="sol-tags"><span># КЭДО</span><span># 63-ФЗ</span></span><span class="sol-open">Открыть →</span></span>
+        </a>
+        <a class="sol-card sol-card--product" data-contour="product" href="https://hr-room.ru/" target="_blank" rel="noopener">
+          <span class="sol-card-top"><span class="sol-badge">MOLGA</span><span class="sol-count">SLA</span></span>
+          <h3>HRroom</h3>
+          <p>Платформа сервисов сотрудника, ЛК и ИИ-ассистент</p>
+          <span class="sol-foot"><span class="sol-tags"><span># Собственный продукт</span><span># ИИ</span></span><span class="sol-open">Открыть ↗</span></span>
+        </a>
+        <a class="sol-card sol-card--product" data-contour="product" href="platform-matrix/">
+          <span class="sol-card-top"><span class="sol-badge">ИНФО</span><span class="sol-count">7 систем</span></span>
+          <h3>Матрица совместимости</h3>
+          <p>Сравнение систем, дорожные карты миграции и ОЦО</p>
+          <span class="sol-foot"><span class="sol-tags"><span># Аудит</span><span># Roadmap</span></span><span class="sol-open">Открыть →</span></span>
+        </a>
+      </div>
+      <div class="page-actions" style="margin-top:18px"><a class="btn btn-ghost" href="platform-matrix/">Сравнить платформы →</a></div>
+    </div>
+  </section>
+
+  <!-- ================= КАК МЫ РАБОТАЕМ: 7 этапов ================= -->
+    <section class="sec process process-v13" id="process" data-surface="quiet" aria-label="Как мы работаем">
+    <div class="section-inner">
+      <p class="section-kicker">Как мы работаем</p>
+      <h2 class="section-title">Полный цикл реализации проекта с ИИ-ускорением</h2>
+      <p class="section-sub">7 этапов методологии MOLGA от глубинных интервью до промышленной эксплуатации</p>
+      <ol class="wsteps">
+        <li class="wstep"><div class="wstep-head"><span class="wnum">01</span><h3>Глубинные интервью и As Is</h3></div><span class="wchip"><i></i>ИИ-анализ требований</span><p>Проводим интервью с заказчиком, выявляем реальную задачу бизнеса, собираем и документируем процессы As Is.</p><div class="wmeta"><span><b>Срок:</b> 3–4 недели</span><span><b>Артефакт:</b> реестр модулей, кастомизаций и интеграций, карта As Is, дорожная карта</span></div></li>
+        <li class="wstep"><div class="wstep-head"><span class="wnum">02</span><h3>Проектирование To Be</h3></div><span class="wchip"><i></i>ИИ-моделирование</span><p>Разрабатываем целевую модель процессов To Be, фиксируем архитектуру, роли, лимиты и точки интеграции.</p><div class="wmeta"><span><b>Срок:</b> 3–4 недели</span><span><b>Артефакт:</b> целевая архитектура, карты To Be, матрица интеграций</span></div></li>
+        <li class="wstep"><div class="wstep-head"><span class="wnum">03</span><h3>Разработка и интеграция</h3></div><span class="wchip"><i></i>ИИ-ускорение кода</span><p>Настраиваем систему и реализуем бесшовное взаимодействие со всем текущим ИТ-ландшафтом компании.</p><div class="wmeta"><span><b>Срок:</b> по объёму волн</span><span><b>Артефакт:</b> настроенный контур, интеграционные сервисы, журнал миграции</span></div></li>
+        <li class="wstep"><div class="wstep-head"><span class="wnum">04</span><h3>Все виды тестирования</h3></div><span class="wchip"><i></i>Авто-тесты &amp; Нагрузка</span><p>Проводим порционное, пользовательское (UAT), интеграционное и нагрузочное тестирование готового контура.</p><div class="wmeta"><span><b>Срок:</b> 2–4 недели</span><span><b>Артефакт:</b> протоколы UAT, интеграционных и нагрузочных тестов, реестр дефектов</span></div></li>
+        <li class="wstep"><div class="wstep-head"><span class="wnum">05</span><h3>Запуск пилотных зон</h3></div><span class="wchip"><i></i>ИИ-мониторинг</span><p>Развёртываем пилот на выбранных подразделениях, собираем обратную связь и доходим сценарии до идеала.</p><div class="wmeta"><span><b>Срок:</b> 4–6 недель</span><span><b>Артефакт:</b> отчёт пилота, выверка расчётов, обратная связь пользователей</span></div></li>
+        <li class="wstep"><div class="wstep-head"><span class="wnum">06</span><h3>Обучение и поддержка</h3></div><span class="wchip"><i></i>Сценарии обучения</span><p>Обучаем пользователей и администраторов, передаём регламенты и безопасно запускаем в эксплуатацию.</p><div class="wmeta"><span><b>Срок:</b> 2–3 недели</span><span><b>Артефакт:</b> регламенты, инструкции, обученные пользователи и администраторы</span></div></li>
+        <li class="wstep"><div class="wstep-head"><span class="wnum">07</span><h3>Поддержка и развитие</h3></div><span class="wchip"><i></i>Предиктивный SLA</span><p>Обеспечиваем сопровождение по SLA, обновляем под изменения законов и планируем развитие системы.</p><div class="wmeta"><span><b>Срок:</b> SLA 5×8 или 7×24</span><span><b>Артефакт:</b> SLA с временем реакции, план обновлений под законодательство, roadmap развития</span></div></li>
+      </ol>
+      <div class="wsteps-note">
+        <p>ИИ ускоряет каждый этап проекта — от анализа требований до нагрузочного тестирования и документации. Сроки сокращаются, но финальное слово всегда за человеком: архитектуру, логику и запуск утверждает экспертная команда.</p><p>Сроки этапов — ориентир: точный календарь и состав работ фиксируем после бесплатной диагностики (5 рабочих дней). NDA — по запросу.</p>
+        <span class="wsteps-pill">Human in the loop · Экспертный контроль</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= КЛИЕНТЫ ================= -->
+    <section class="sec partners" id="clients" data-surface="quiet" aria-label="Клиенты">
+    <div class="section-inner">
+      <p class="section-kicker">Клиенты</p>
+      <h2 class="section-title">Нам доверяют клиенты</h2>
+      <p class="section-sub">Проекты MOLGA Consulting для крупных российских и международных компаний. Выберите отрасль и решение — покажем подходящие проекты.</p>
+      <div class="client-filters" id="clientFilters" aria-label="Фильтры клиентов и проектов">
+        <div class="cf-row" data-group="industry"><span class="cf-label">Отрасль</span></div>
+        <div class="cf-row" data-group="solution"><span class="cf-label">Решение</span></div>
+        <div class="cf-row cf-foot"><button type="button" class="cf-reset" id="cfReset">Сбросить фильтры</button><span class="cf-count" id="cfCount" role="status" aria-live="polite"></span></div>
+      </div>
+      <div class="client-cards" id="clientCards"></div>
+      <p class="client-empty" id="clientEmpty" hidden>По этой комбинации проектов пока нет — сбросьте фильтр или выберите другую отрасль.</p>
+    </div>
+  </section>
+
+  <!-- ================= ПАРТНЁРЫ ================= -->
+    <section class="sec partners-v12" id="partners" data-surface="quiet" aria-label="Партнёры">
+    <div class="section-inner">
+      <p class="section-kicker">Партнёры</p>
+      <h2 class="section-title">Технологические партнёры</h2>
+      <p class="section-sub">Работаем с технологиями и платформами, которые выбирает крупный бизнес.</p>
+      <div class="partners-grid">
+        <a class="partner-tile" href="partners/galaktika/" aria-label="Корпорация Галактика — страница партнёра"><img src="assets/partners/galaktika.webp" alt="Логотип Корпорация Галактика" loading="lazy" width="1500" height="476" decoding="async"></a>
+        <a class="partner-tile" href="partners/boss/" aria-label="БОСС — страница партнёра"><img src="assets/partners/boss.webp" alt="Логотип БОСС" loading="lazy" width="1500" height="476" decoding="async"></a>
+        <a class="partner-tile" href="partners/1s-bitriks/" aria-label="1С-Битрикс — страница партнёра"><img src="assets/partners/1s-bitriks.webp" alt="Логотип 1С-Битрикс" loading="lazy" width="195" height="35" decoding="async"></a>
+        <a class="partner-tile" href="partners/goodt/" aria-label="Goodt — страница партнёра"><img src="assets/partners/goodt.webp" alt="Логотип Goodt" loading="lazy" width="1500" height="476" decoding="async"></a>
+        <a class="partner-tile" href="partners/sap/" aria-label="SAP — страница партнёра"><img src="assets/partners/sap.webp" alt="Логотип SAP" loading="lazy" width="121" height="60" decoding="async"></a>
+        <a class="partner-tile" href="partners/successfactors/" aria-label="SAP SuccessFactors — страница партнёра"><img src="assets/partners/successfactors.webp" alt="Логотип SAP SuccessFactors" loading="lazy" width="200" height="38" decoding="async"></a>
+        <a class="partner-tile" href="partners/vk-people-hub-talent/" aria-label="VK People Hub Talent — страница партнёра"><img src="assets/partners/vk.webp" alt="Логотип VK People Hub Talent" loading="lazy" width="335" height="50" decoding="async"></a>
+        <a class="partner-tile" href="partners/mirapolis/" aria-label="Mirapolis — страница партнёра"><img src="assets/partners/mirapolis.webp" alt="Логотип Mirapolis" loading="lazy" width="1500" height="476" decoding="async"></a>
+        <a class="partner-tile" href="partners/websoft/" aria-label="Websoft — страница партнёра"><img src="assets/partners/websoft.webp" alt="Логотип Websoft" loading="lazy" width="1500" height="465" decoding="async"></a>
+        <a class="partner-tile" href="partners/ingentis/" aria-label="Ingentis — страница партнёра"><img src="assets/partners/ingentis.webp" alt="Логотип Ingentis" loading="lazy" width="120" height="79" decoding="async"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= О КОМПАНИИ ================= -->
+    <section class="sec about-main" id="about" data-surface="quiet" aria-label="О компании">
+    <div class="bg-contour bg-contour--left" aria-hidden="true"></div>
+    <div class="section-inner">
+      <div class="about-main-grid">
+        <div class="about-logo-card"><img src="assets/logo.png" alt="MOLGA Consulting" loading="lazy" width="1237" height="436" decoding="async"></div>
+        <div>
+          <p class="section-kicker">О компании</p>
+          <h2>С 2006 года помогаем крупным компаниям и госсектору выстраивать управляемые HR-системы</h2>
+          <p class="about-bold">20 лет практики в корпоративном HR-консалтинге · 250+ реализованных проектов.</p>
+          <p class="about-text">От поддержки и локализации SAP HCM — с собственными обновлениями («нотами») под законы РФ — до поэтапного перехода на российские платформы: 1С, VK, Websoft, Mirapolis, БОСС, «Галактика», сервисы HRroom и прикладные ИИ-сценарии с контролем человека.</p>
+          <div class="page-actions" style="margin-top:14px"><a class="btn btn-ghost" href="about/">Подробнее о компании →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= КЕЙСЫ: «герой-кейс + список» ================= -->
+    <section class="sec cases-v13" id="cases" data-surface="editorial" aria-label="Кейсы">
+    <div class="bg-contour bg-contour--left" aria-hidden="true"></div>
+    <div class="section-inner">
+      <p class="section-kicker">Кейсы</p>
+      <h2 class="section-title">Проекты, которые работают в масштабе бизнеса</h2>
+      <p class="section-sub">Выберите отрасль или задачу, чтобы увидеть примеры.</p>
+      <div class="case-top">
+        <div class="case-filters" id="caseFilters" role="group" aria-label="Фильтр кейсов">
+          <button type="button" class="chip is-on" data-filter="all">Все</button>
+          <button type="button" class="chip" data-filter="sap">SAP</button>
+          <button type="button" class="chip" data-filter="hire">Найм</button>
+          <button type="button" class="chip" data-filter="integrations">Интеграции</button>
+        </div>
+        <p class="case-count" id="caseCount" role="status" aria-live="polite">Найдено: 6 проектов</p>
+      </div>
+      <div class="case-layout">
+        <article class="case-hero" id="caseHero" aria-live="polite">
+          <div class="case-hero-top"><span class="case-client" id="caseHeroClient">НЛМК</span><span class="case-tag" id="caseHeroTag">SAP</span></div>
+          <dl class="case-hero-dl">
+            <div class="row"><dt>Задача</dt><dd id="caseHeroTask">Развитие лидерства и вовлечённости сотрудников</dd></div>
+            <div class="row"><dt>Решение</dt><dd id="caseHeroSolution">Внедрение ролевой модели вовлекающего лидерства</dd></div>
+            <div class="row result"><dt>Результат</dt><dd id="caseHeroResult">Каждый сотрудник получил понятные «правила игры», единые для всех площадок группы; сотрудников с ежегодным MBI — 47 тыс. (96% численности), трудозатраты на оценку сокращены более чем на 80 млн руб. в год.</dd></div>
+          </dl>
+          <div class="case-hero-actions"><a class="btn btn-primary btn-sm" id="caseHeroLink" href="cases/nlmk/">Открыть кейс →</a><a class="btn btn-ghost btn-sm" href="cases/">Все кейсы →</a></div>
+        </article>
+        <div class="case-list" id="caseList">
+          <button type="button" class="case-item is-on" data-case="nlmk" data-tags="sap"><span><strong>НЛМК</strong><span class="case-item-task">Ролевая модель вовлекающего лидерства</span></span><span class="case-item-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="case-item" data-case="megafon" data-tags="integrations"><span><strong>МегаФон</strong><span class="case-item-task">Цифровая экосистема для сотрудников</span></span><span class="case-item-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="case-item" data-case="biocad" data-tags="sap"><span><strong>BIOCAD</strong><span class="case-item-task">HR-платформа на базе SAP SuccessFactors</span></span><span class="case-item-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="case-item" data-case="efes" data-tags="integrations"><span><strong>AB InBev Efes</strong><span class="case-item-task">Travel Management и единый кадрово-расчётный центр</span></span><span class="case-item-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="case-item" data-case="cherkizovo" data-tags="sap"><span><strong>Черкизово</strong><span class="case-item-task">Внедрение SAP HCM в Группе «Черкизово»</span></span><span class="case-item-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="case-item" data-case="severstal" data-tags="hire"><span><strong>Северсталь</strong><span class="case-item-task">Автоматизация процессов управления персоналом</span></span><span class="case-item-arrow" aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <p class="case-empty" id="caseEmpty" hidden>Кейсы по этому направлению готовим — уточним на этапе MVP.</p>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- ================= ФОРМА ================= -->
+    <section class="sec cta cta-v13" id="form" data-surface="anchor" aria-label="Обсудить проект">
+    <div class="bg-contour bg-contour--left" aria-hidden="true"></div>
+    <div class="section-inner cta-grid">
+      <div class="cta-copy">
+        <p class="section-kicker">Обсудить проект</p>
+        <h2 class="section-title">Соберём ваши HR-процессы в одну систему</h2>
+        <p class="section-sub">Расскажите о задаче, и мы предложим архитектуру решения. Без обязательств и общих слов.</p>
+        <p class="cta-phone"><a href="tel:+74959269807">+7 (495) 926-98-07</a></p>
+      </div>
+      <form class="cta-form glass" id="leadForm" novalidate>
+        <p class="form-topic" id="formTopic" hidden></p>
+        <div class="form-context" id="formContext" hidden><span class="form-context-text" id="formContextText"></span><button type="button" class="form-context-clear" id="formContextClear">Очистить</button></div>
+        <input type="hidden" name="inquiryContext" id="inquiryContextField">
+        <label>Имя*
+          <input type="text" name="name" required autocomplete="name" maxlength="100" placeholder="Как к вам обращаться">
+        </label>
+        <div class="form-row2">
+          <label>Компания
+            <input type="text" name="company" autocomplete="organization" maxlength="150" placeholder="Название компании">
+          </label>
+          <label>E-mail
+            <input type="email" name="email" inputmode="email" autocomplete="email" maxlength="150" placeholder="name@company.ru">
+          </label>
+        </div>
+        <label>Телефон*
+          <input type="tel" name="contact" required inputmode="tel" autocomplete="tel" maxlength="40" placeholder="+7 (___) ___-__-__">
+        </label>
+        <label>Коротко о задаче
+          <textarea id="taskInput" name="task" rows="3" maxlength="4000" placeholder="Например: 1С:ЗУП, 1 500 сотрудников, хотим КЭДО и электронные справки"></textarea>
+        </label>
+        <textarea id="questionField" name="question" hidden></textarea>
+        <input type="hidden" name="gameState" id="gameStateField">
+        <div class="hp-field" aria-hidden="true">
+          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        </div>
+        <label class="form-consent" for="leadConsent">
+          <input type="checkbox" id="leadConsent" name="consent" value="yes" required autocomplete="off">
+          <span>Я даю согласие на обработку персональных данных в соответствии с <a href="/molga-site/privacy/" target="_blank" rel="noopener">политикой обработки персональных данных</a>.</span>
+        </label>
+        <p class="form-attach" id="formAttach" role="status" hidden></p>
+        <p class="form-error" role="alert" hidden></p>
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Получить консультацию</button>
+        <p class="form-note">Ответим в течение рабочего дня. Шаг 1 — 30-минутный созвон. Шаг 2 — бесплатная диагностика и план перехода за 5 рабочих дней. NDA — по запросу.</p>
+        <p class="form-note"><a href="#privacy" class="js-privacy-link">Политика обработки персональных данных</a>. Клиентская почта: <a href="mailto:molga@molga.ru">molga@molga.ru</a> · <a href="tel:+74959269807">+7 (495) 926-98-07</a></p>
+      </form>
+      <div class="form-success glass" id="formSuccess" hidden>
+        <div class="ok-badge">✓</div>
+        <h3>Спасибо! Заявка отправлена</h3>
+        <p>Свяжемся с вами в течение рабочего дня. NDA — по запросу.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= НОВОСТИ (после CTA, не перед доверием) ================= -->
+    <section class="news" id="news" data-surface="editorial" aria-label="Новости">
+    <div class="section-inner">
+      <p class="section-kicker">Новости MOLGA Consulting</p>
+      <h2 class="section-title">Что происходит в MOLGA</h2>
+      <div class="news-tiles">
+        <a class="news-tile glass" href="news/blog/">
+          <span class="tile-kicker">Блог</span>
+          <h3>Статьи и экспертиза MOLGA</h3>
+          <p>Разбираем HR-процессы, КЭДО, расчёт зарплаты и прикладной ИИ в управлении персоналом.</p>
+          <span class="tile-more">Открыть блог →</span>
+        </a>
+        <a class="news-tile glass" href="news/events/">
+          <span class="tile-kicker">Мероприятия</span>
+          <h3>Вебинары и события</h3>
+          <p>Актуальные мероприятия MOLGA Consulting; прошедшие — в архиве.</p>
+          <span class="tile-more">Смотреть мероприятия →</span>
+        </a>
+      </div>
+      <p class="year-title">Новости 2026 года</p>
+      <div class="news-list">
+        <article class="news-item news-item--v2 glass">
+          <span class="news-thumb"><img src="assets/news/keto.webp" alt="Рынок HR Tech и стыковка КЭДО с учётным ядром" loading="lazy" width="1344" height="756" decoding="async"></span>
+          <div>
+            <span class="news-tag">КЭДО и рынок · Дайджест рынка</span><span class="news-date">16.11.2026</span>
+            <h3>Рынок HR Tech и стыковка КЭДО с учётным ядром</h3>
+            <p>По данным обзоров рынка (в частности, оценок TAdviser за 2025 год выше 42 млрд руб. и отчётов Smart Ranking / RB.RU за первое полугодие 2026 года), сегмент растёт, но узким местом остаётся интеграция.</p>
+            <p>Для крупных компаний критично оценивать не только подписание документов, но и обмен данными с расчётными и кадровыми системами (1С:ЗУП, БОСС, SAP), чтобы не множить ручные сверки.</p>
+          </div>
+        </article>
+        <article class="news-item news-item--v2 glass">
+          <span class="news-thumb"><img src="assets/news/time.webp" alt="Изменения по сверхурочной работе: что сверить в табелях и расчёте" loading="lazy" width="1344" height="756" decoding="async"></span>
+          <div>
+            <span class="news-tag">Трудовое право и расчёт · Комментарий контура</span><span class="news-date">01.12.2026</span>
+            <h3>Изменения по сверхурочной работе: что сверить в табелях и расчёте</h3>
+            <p>Федеральный закон от 25.05.2026 № 144-ФЗ (изменения в ст. 99 ТК РФ, действующие с 1 сентября 2026 года) допускает повышение лимита переработок до 240 часов в год только при соблюдении установленных условий.</p>
+            <p>Повышение не действует автоматически для всех: требуются основания в коллективном договоре или отраслевом/межотраслевом соглашении, согласие работника и учёт ограничений по категориям (включая вредные условия и требования к медосмотрам/ознакомлению). Перед закрытием периодов командам ИТ и HR стоит проверить правила выгрузки табелей и алгоритмы начислений.</p>
+          </div>
+        </article>
+        <article class="news-item news-item--v2 glass">
+          <span class="news-thumb"><img src="assets/news/ai.webp" alt="Что показывают наблюдения за внедрением ИИ в организациях" loading="lazy" width="1344" height="756" decoding="async"></span>
+          <div>
+            <span class="news-tag">ИИ и практика · Дайджест рынка</span><span class="news-date">14.12.2026</span>
+            <h3>Что показывают наблюдения за внедрением ИИ в организациях</h3>
+            <p>Исследования и разборы практики 2026 года (включая публикации Anthropic) указывают на разрыв между ожиданиями от ИИ и реальной перестройкой процессов.</p>
+            <p>Рост использования моделей сам по себе не гарантирует эффекта: в отчётах отмечаются влияние внешних факторов и дополнительная нагрузка на проверку и валидацию результата.</p>
+          </div>
+        </article>
+      </div>
+      <div class="news-actions">
+        <a class="btn btn-ghost" href="news/archive/">Архив новостей →</a>
+        <a class="btn btn-ghost" href="news/">Все новости →</a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer footer-v9 footer-v12" id="contacts">
+  <div class="footer-inner fv9-inner">
+    <div class="fv9-top">
+      <div class="logo-chip small"><img src="assets/logo.png" alt="MOLGA Consulting"></div>
+    </div>
+    <div class="fv12-cols">
+      <div class="fv12-col">
+        <h4>Решения по управлению персоналом</h4>
+        <p class="fv12-phone"><span class="fv12-cap">Консультация</span><br><a href="tel:+74959269807">8 (495) 926 98 07</a></p>
+        <p class="fv12-mail"><span class="fv12-cap">По вопросам сотрудничества</span><br><a href="mailto:pr@molga.ru">pr@molga.ru</a></p>
+        <p class="fv12-addr">117105, Москва, Варшавское шоссе, д. 1, стр. 1–2, БЦ «W-Plaza»</p>
+      </div>
+      <div class="fv12-col">
+        <h4>Направления</h4>
+        <div class="fv12-directions">
+          <span>Автоматизация HR</span>
+          <span>HR бизнес-консалтинг</span>
+          <span>Управленческий консалтинг</span>
+          <span>Бизнес-аналитика</span>
+          <span>Мобильные решения</span>
+          <span>Управление безопасностью труда и охраной здоровья</span>
+          <span>Сопровождение и поддержка</span>
+          <a href="privacy/" target="_blank" rel="noopener">Конфиденциальность</a>
+          <span>Охрана труда</span>
+        </div>
+      </div>
+      <div class="fv12-col">
+        <h4>Компания</h4>
+        <a href="about/">О компании</a>
+        <a href="about/values/">Ценности компании</a>
+        <a href="about/leadership/">Руководство</a>
+        <a href="about/careers/">Карьера</a>
+        <a href="news/">Новости</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+    </div>
+    <p class="fv12-legal">«MOLGA» — зарегистрированный товарный знак. Наименования «MOLGA» и «MOLGA Consulting» в зависимости от контекста могут относиться к ООО «МОЛГА», ООО «МОЛГА Консалтинг» и другим компаниям, работающим под брендом.</p>
+    <p class="fv9-bottom">© 2006–2026. ООО «МОЛГА Консалтинг» — HR-консалтинг, автоматизация процессов и прикладной ИИ. · <a href="privacy/" target="_blank" rel="noopener">Политика обработки персональных данных</a></p>
+  </div>
+</footer>
+  <!-- ================= Модалка «Собери свой HR-куб» ================= --><div class="modal" id="builderModal" hidden>
+  <div class="modal-back" data-close="1"></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="builderTitle">
+    <button class="modal-close" type="button" aria-label="Закрыть" data-close="1">×</button>
+    <div class="modal-layout">
+      <div class="modal-main">
+        <p class="modal-kicker">Мини-диагностика</p>
+        <h2 class="modal-title" id="builderTitle">Собери свой HR-куб</h2>
+        <p class="modal-sub">Выберите одно или несколько направлений — появятся подпункты. Отметьте 2–4 пункта: покажем, с чего обычно начинают, и отправим план диагностики за 5 рабочих дней.</p>
+        <div class="cats" id="cats" role="group" aria-label="Направления"></div>
+        <div class="subs" id="subs" hidden></div>
+        <p class="builder-hint" id="builderHint" role="status" aria-live="polite"></p>
+        <div class="diag" id="builderDiag" hidden aria-live="polite">
+          <p class="diag-title" id="diagTitle"></p>
+          <p class="diag-text" id="diagText"></p>
+          <p class="diag-count" id="diagCount"></p>
+        </div>
+        <form class="quick-form" id="quickForm" hidden novalidate>
+          <p class="quick-title">Куда отправить план диагностики?</p>
+          <div class="quick-row">
+            <label>Имя*
+              <input type="text" name="qname" required autocomplete="name" maxlength="100" placeholder="Как к вам обращаться">
+            </label>
+            <label>Телефон*
+              <input type="tel" name="qphone" required inputmode="tel" autocomplete="tel" maxlength="40" placeholder="+7 (___) ___-__-__">
+            </label>
+            <label>E-mail
+              <input type="email" name="qemail" inputmode="email" autocomplete="email" maxlength="150" placeholder="name@company.ru">
+            </label>
+          </div>
+          <div class="hp-field" aria-hidden="true">
+            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          </div>
+          <label class="form-consent" for="quickConsent">
+            <input type="checkbox" id="quickConsent" name="consent" value="yes" required autocomplete="off">
+            <span>Я даю согласие на обработку персональных данных в соответствии с <a href="/molga-site/privacy/" target="_blank" rel="noopener">политикой обработки персональных данных</a>.</span>
+          </label>
+          <p class="form-error" role="alert" hidden></p>
+          <p class="quick-note">Ответим в течение рабочего дня. NDA — по запросу. <a href="#privacy" class="js-privacy-link">Политика обработки ПД</a>.</p>
+        </form>
+        <div class="quick-success" id="quickSuccess" hidden>
+          <div class="ok-badge">✓</div>
+          <h3>Заявка принята</h3>
+          <p>Менеджер получит состав вашего HR-куба и свяжется с вами в течение рабочего дня.</p>
+        </div>
+        <p class="modal-note">Это ориентир, а не консультация: точный план и сроки покажет бесплатная диагностика — 5 рабочих дней, без обязательств.</p>
+      </div>
+      <div class="modal-side">
+        <div class="modal-stage" id="modalStage" aria-hidden="true">
+          <div class="cube-shell"><div class="cube"></div></div>
+        </div>
+        <p class="modal-side-cap">HR-куб пересобирается, когда вы отмечаете процессы</p>
+        <div class="modal-side-actions" id="modalSideActions" hidden>
+          <button type="submit" form="quickForm" class="btn btn-primary" id="quickSubmit">Получить план диагностики · 5 рабочих дней</button>
+          <button type="button" class="btn btn-ghost" id="cubeToForm">Передать контур в заявку</button>
+          <button type="button" class="quick-alt" id="toFullForm">Перейти к полной форме →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  <!-- ================= Модалка «О компании» ================= --><div class="about-back" id="aboutBack"></div>
+<div class="about-modal" id="aboutModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="aboutTitle">
+  <button type="button" class="detail-close" id="aboutClose" aria-label="Закрыть">×</button>
+  <p class="detail-kicker">О компании</p>
+  <h3 id="aboutTitle">MOLGA Consulting: HR-технологии с 2006 года</h3>
+  <p class="about-modal-sub">Мы собираем HR-процессы крупных компаний в единую цифровую систему: от найма до зарплаты и КЭДО.</p>
+  <div class="fact-cards">
+    <article class="fact-card glass"><span class="fact-num">с 2006 года</span><p>Внедряем HR-технологии в компаниях, где важны масштаб и надёжность. Экспертиза в HR и проектах цифровизации.</p></article>
+    <article class="fact-card glass"><span class="fact-num">250+ проектов</span><p>От точечной автоматизации до комплексных HR-экосистем для крупного бизнеса.</p></article>
+  </div>
+</div>
+  <!-- ================= Модалка «Политика ПД» (заглушка) ================= --><div class="about-back" id="privacyBack"></div>
+<div class="about-modal" id="privacyModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="privacyTitle">
+  <button type="button" class="detail-close" id="privacyClose" aria-label="Закрыть">×</button>
+  <p class="detail-kicker">Документы</p>
+  <h3 id="privacyTitle">Политика обработки персональных данных</h3>
+  <p class="privacy-text">Политика обработки персональных данных MOLGA Consulting размещена на сайте компании molga.ru.</p>
+  <p class="privacy-text"><a href="privacy/" target="_blank" rel="noopener" style="color:#00367B;text-decoration:underline">Открыть политику конфиденциальности на molga.ru →</a></p>
+  <button type="button" class="btn btn-primary btn-sm" id="privacyOk">Понятно</button>
+</div>
+
+<div class="data-rail" aria-hidden="true"><span class="data-node" id="dataNode"></span></div>
+<a class="sticky-cta" id="stickyCta" href="#form">Обсудить проект</a>
+  <!-- ================= Мобильное меню ================= --><div class="mobile-menu" id="mobileMenu" hidden>
+  <button type="button" class="mm-close" id="mmClose" aria-label="Закрыть меню">×</button>
+  <a href="#services">Услуги</a>
+  <a href="#solutions">Решения</a>
+  <a href="#clients">Клиенты</a>
+  <a href="#partners">Партнёры</a>
+  <a href="#about">О компании</a>
+  <a href="about/values/">Ценности компании</a>
+  <a href="about/leadership/">Руководство</a>
+  <a href="about/careers/">Карьера</a>
+  <a href="news/">Новости</a>
+  <a href="#cases">Кейсы</a>
+  <a href="services/avtomatizatsiya-hr-protsessov/">Автоматизация HR-процессов</a>
+  <a href="cube-game/">До / После: собери HR-куб</a>
+  <a href="ai-cube/">ИИ-куб: симулятор</a>
+  <a href="#blueprint" class="js-bp-open">Blueprint: 5 процессов</a>
+  <a href="#contacts">Контакты</a>
+</div>
+  <!-- ================= BLUEPRINT-ОВЕРЛЕЙ (Glass HUD): 5 процессов ================= --><div class="blueprint" id="blueprint" role="dialog" aria-modal="true" aria-labelledby="bpTitle" hidden>
+  <div class="bp-top">
+    <div class="bp-brand">
+      <span class="logo-chip small"><img src="assets/logo.png" alt="MOLGA Consulting"></span>
+      <span class="bp-brand-name">Blueprint · HR-процессы</span>
+    </div>
+    <nav class="bp-index" id="bpIndex" aria-label="Индекс процессов"></nav>
+    <button type="button" class="bp-close" id="bpClose" aria-label="Закрыть Blueprint"><span class="bp-close-word">Закрыть</span><span aria-hidden="true">×</span></button>
+  </div>
+  <div class="bp-body">
+    <nav class="bp-rail" id="bpRail" aria-label="5 процессов Blueprint"></nav>
+    <div class="bp-main" id="bpMain" tabindex="-1">
+      <p class="bp-crumbs" id="bpCrumbs"></p>
+      <h2 class="bp-title" id="bpTitle"></h2>
+      <p class="bp-sub" id="bpSub"></p>
+
+      <div class="bp-state" aria-label="Состояние процесса">
+        <div class="bp-state-switch" role="group" aria-label="Переключатель До / После">
+          <button type="button" class="bp-state-btn" data-bp-state="before" aria-pressed="false">До</button>
+          <button type="button" class="bp-state-btn is-on" data-bp-state="after" aria-pressed="true">После</button>
+        </div>
+        <p class="bp-state-line" id="bpStateLine"></p>
+      </div>
+
+      <section class="bp-block" aria-label="Что вы получаете в управлении">
+        <p class="bp-kicker">Что вы получаете в управлении</p>
+        <p class="bp-effect" id="bpEffect"></p>
+      </section>
+      <section class="bp-block" aria-label="Честная рамка: ИИ и человек">
+        <p class="bp-kicker">Честная рамка: ИИ и человек</p>
+        <div class="bp-ai" id="bpAi"></div>
+      </section>
+      <p class="bp-foot-note">Ориентиры и метрики уточняются на диагностике под ваш контур.</p>
+    </div>
+    <aside class="bp-side" aria-label="На чём собираем и действия">
+      <div class="bp-side-card glass">
+        <p class="bp-side-kicker">На чём собираем</p>
+        <div class="bp-chips" id="bpChips"></div>
+        <p class="bp-side-note">Платформы ведут на страницы раздела «Решения», продукты HRroom — на сайт hr-room.ru.</p>
+      </div>
+      <div class="bp-side-card bp-cta-card glass">
+        <p class="bp-side-kicker">Следующий шаг</p>
+        <button type="button" class="btn btn-primary btn-block bp-cta" id="bpCtaSim"></button>
+        <button type="button" class="btn btn-ghost btn-block bp-cta2" id="bpCtaBudget" hidden></button>
+        <button type="button" class="btn btn-ghost btn-block bp-cta2" id="bpCtaForm"></button>
+        <p class="bp-meta" id="bpMeta"></p>
+      </div>
+    </aside>
+  </div>
+</div>
+  <!-- v14: модалка поиска (Ctrl/Cmd+K) --><div class="smodal" id="searchModal" role="dialog" aria-modal="true" aria-label="Поиск по сайту" hidden>
+  <div class="smodal-back" data-sclose="1"></div>
+  <div class="smodal-card">
+    <div class="smodal-top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5 L21 21"></path></svg>
+      <input type="search" class="smodal-input" id="searchModalInput" placeholder="Поиск: КЭДО, расчёт ЗП, траектории обучения…" autocomplete="off" aria-label="Поиск по сайту">
+      <kbd class="smodal-kbd">Esc</kbd>
+      <button type="button" class="smodal-close" data-sclose="1" aria-label="Закрыть поиск">×</button>
+    </div>
+    <div class="smodal-hints" id="searchHints"></div>
+    <div class="smodal-results" id="searchResults" role="listbox" aria-label="Результаты поиска"></div>
+  </div>
+</div>
+
+  <script type="module" src="/molga-site/_astro/index.astro_astro_type_script_index_0_lang.BgFXhJqQ.js"></script>
+  <style>
+    .hero-visual.hero-pending .stage { display: none !important; }
+  </style>
+  <script>
+    (function () {
+      var visual = document.querySelector('.hero-visual');
+      if (!visual) return;
+      var desktop = window.matchMedia && window.matchMedia('(min-width: 1021px)').matches;
+      if (!desktop) {
+        visual.classList.add('no-webgl');
+        return;
+      }
+      // Пока 3D-бандл отложен (пауза после load), прячем CSS-фолбэк-куб: main.js через 300 мс после load
+      // добавит no-webgl и построит .stage — на десктопе он не должен мелькать сине-белым кубом до 3D.
+      // Прячем двумя способами: класс hero-pending (правило в inline-<style> выше) и inline-стиль display:none
+      // на #heroStage — это работает даже со старым закэшированным CSS. Если бандл не загрузится (сеть) —
+      // фолбэк возвращается и становится виден как страховка.
+      var stage = document.getElementById('heroStage');
+      visual.classList.add('hero-pending');
+      if (stage) stage.style.display = 'none';
+      function releaseFallback() {
+        visual.classList.remove('hero-pending');
+        if (stage) stage.style.display = '';
+      }
+      var loaded = false;
+      function loadBundle() {
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.src = "/molga-site/assets/v14-hero-bundle.js";
+        s.defer = true;
+        s.onerror = function () { releaseFallback(); };
+        // как только бандл выставил three-on — снимаем no-webgl и hero-pending, чтобы CSS-куб не оставался поверх canvas.
+        s.onload = function () {
+          var n = 0;
+          var t = setInterval(function () {
+            if (visual.classList.contains('three-on')) {
+              visual.classList.remove('no-webgl');
+              releaseFallback();
+              clearInterval(t);
+            } else if (++n > 80) {
+              clearInterval(t);
+              releaseFallback();
+            }
+          }, 100);
+        };
+        document.body.appendChild(s);
+      }
+      function schedule() {
+        // пауза после load: даём браузеру дорисовать первый экран (LCP), затем в простое догружаем 3D
+        setTimeout(function () {
+          if ('requestIdleCallback' in window) window.requestIdleCallback(loadBundle, { timeout: 1500 });
+          else setTimeout(loadBundle, 150);
+        }, 700);
+      }
+      if (document.readyState === 'complete') schedule();
+      else window.addEventListener('load', schedule);
+    })();
+  </script>
+
+    <script>window.__MOLGA_ANALYTICS__ = { ymId: "", ga4Id: "" }; window.__MOLGA_LEAD_CONFIG__ = window.__MOLGA_LEAD_CONFIG__ || { endpoint: "", demo: true };</script>
+    <script defer src="/molga-site/assets/consent.js"></script>
+  </body>
+</html>
