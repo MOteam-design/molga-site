@@ -31,7 +31,7 @@
     <link rel="preload" href="/molga-site/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/molga-site/fonts/golos-text-latin.woff2" as="font" type="font/woff2" crossorigin>
     
-    <link rel="preload" as="script" href="/molga-site/assets/v14-hero-bundle.js" media="(min-width: 1021px)">
+    <link rel="preload" as="script" href="/molga-site/assets/v14-hero-bundle.js">
     <link rel="stylesheet" href="/molga-site/fonts/golos-text.css">
     
     <link rel="stylesheet" href="/molga-site/home-v14.css">
@@ -755,13 +755,8 @@
     (function () {
       var visual = document.querySelector('.hero-visual');
       if (!visual) return;
-      var desktop = window.matchMedia && window.matchMedia('(min-width: 1021px)').matches;
-      if (!desktop) {
-        visual.classList.add('no-webgl');
-        return;
-      }
       // Пока 3D-бандл в пути, прячем CSS-фолбэк-куб: main.js через 300 мс после load добавит no-webgl
-      // и построит .stage — на десктопе он не должен мелькать сине-белым кубом до 3D.
+      // и построит .stage — он не должен мелькать сине-белым кубом до 3D (ни на компьютере, ни на телефоне).
       // Прячем двумя способами: класс hero-pending (правило в inline-<style> выше) и inline-стиль display:none
       // на #heroStage — это работает даже со старым закэшированным CSS. Если бандл не загрузится (сеть) —
       // фолбэк возвращается и становится виден как страховка.
@@ -798,7 +793,7 @@
       }
       // Запускаем загрузку после первой отрисовки кадра: не задерживаем первую отрисовку/LCP (скрипт не выполняется
       // до первого кадра), но и не ждём window.load + 700 мс, как раньше (на GitHub Pages куб появлялся через 4–5 с).
-      // Сам файл уже скачивается заранее через <link rel="preload"> в BaseLayout. Мобильные сюда не доходят.
+      // Сам файл уже скачивается заранее через <link rel="preload"> в BaseLayout.
       var started = false;
       function start() { if (started) return; started = true; loadBundle(); }
       if (window.requestAnimationFrame) {
